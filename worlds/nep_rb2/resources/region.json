@@ -9,11 +9,11 @@
             },
             {
                 "Exit": "Arfoire's Factory",
-                "Method": "Level 40 && Dungeon ARFOIRES_FACTORY"
+                "Method": "Dungeon ARFOIRES_FACTORY"
             },
             {
                 "Exit": "Atari Marsh",
-                "Method": "Level 20 && Dungeon ATARI_MARSH"
+                "Method": "Dungeon ATARI_MARSH"
             },
             {
                 "Exit": "Darkness 60",
@@ -25,51 +25,51 @@
             },
             {
                 "Exit": "Gamindustri Graveyard",
-                "Method": "Level 50 && Dungeon GAMINDUSTRI_GRAVEYARD"
+                "Method": "Dungeon GAMINDUSTRI_GRAVEYARD"
             },
             {
                 "Exit": "Gapain Field",
-                "Method": "Level 20 && Dungeon GAPAIN_FIELD"
+                "Method": "Dungeon GAPAIN_FIELD"
             },
             {
                 "Exit": "Graveyard - Oblivion",
-                "Method": "Level 60 && Dungeon GRAVEYARD_OBLIVION"
+                "Method": "Dungeon GRAVEYARD_OBLIVION"
             },
             {
                 "Exit": "Hellfire Hollow",
-                "Method": "Level 70 && Dungeon HELLFIRE_HOLLOW"
+                "Method": "Dungeon HELLFIRE_HOLLOW"
             },
             {
                 "Exit": "Icicle Pathway",
-                "Method": "Level 60 && Dungeon ICICLE_PATHWAY"
+                "Method": "Dungeon ICICLE_PATHWAY"
             },
             {
                 "Exit": "Infinite Corridor",
-                "Method": "Level 70 && Dungeon INFINITE_CORRIDOR"
+                "Method": "Dungeon INFINITE_CORRIDOR"
             },
             {
                 "Exit": "Iris Field",
-                "Method": "Level 30 && Dungeon IRIS_FIELD"
+                "Method": "Dungeon IRIS_FIELD"
             },
             {
                 "Exit": "Junk Box",
-                "Method": "Level 60 && Dungeon JUNK_BOX"
+                "Method": "Dungeon JUNK_BOX"
             },
             {
                 "Exit": "LAN Castle - Underground",
-                "Method": "Level 30 && Dungeon LAN_CASTLE_UNDERGROUND"
+                "Method": "Dungeon LAN_CASTLE_UNDERGROUND"
             },
             {
                 "Exit": "LAN Castle",
-                "Method": "Level 40 && Dungeon LAN_CASTLE"
+                "Method": "Dungeon LAN_CASTLE"
             },
             {
                 "Exit": "Lost Ruins",
-                "Method": "Level 70 && Dungeon LOST_RUINS"
+                "Method": "Dungeon LOST_RUINS"
             },
             {
                 "Exit": "Lowee Global Expo - East",
-                "Method": "Level 10 && Dungeon LOWEE_GLOBAL_EXPO"
+                "Method": "Dungeon LOWEE_GLOBAL_EXPO"
             },
             {
                 "Exit": "Midcompany",
@@ -77,11 +77,11 @@
             },
             {
                 "Exit": "Panan Jungle",
-                "Method": "Level 70 && Dungeon PANAN_JUNGLE"
+                "Method": "Dungeon PANAN_JUNGLE"
             },
             {
-                "Exit": "Powerlevel Island",
-                "Method": "Level 20 && Dungeon POWERLEVEL_ISLAND"
+                "Exit": "Power",
+                "Method": "Dungeon POWERLEVEL_ISLAND"
             },
             {
                 "Exit": "Rebeat Resort",
@@ -93,19 +93,19 @@
             },
             {
                 "Exit": "Severed Dimension",
-                "Method": "Level 30 && Dungeon SEVERED_DIMENSION"
+                "Method": "Dungeon SEVERED_DIMENSION"
             },
             {
                 "Exit": "Sublie Road",
-                "Method": "Level 60 && Dungeon SUBLIE_ROAD"
+                "Method": "Dungeon SUBLIE_ROAD"
             },
             {
                 "Exit": "Trinity Marsh",
-                "Method": "Level 70 && Dungeon TRINITY_MARSH"
+                "Method": "Dungeon TRINITY_MARSH"
             },
             {
                 "Exit": "Underverse",
-                "Method": "Level 20 && Dungeon UNDERVERSE"
+                "Method": "Dungeon UNDERVERSE"
             },
             {
                 "Exit": "Virtua Forest - Depths",
@@ -117,7 +117,7 @@
             },
             {
                 "Exit": "World Labyrinth - 1st Floor",
-                "Method": "Level 20 && Dungeon WORLD_LABRYNTH"
+                "Method": "Dungeon WORLD_LABRYNTH"
             }
         ],
         "DLC": 0,
@@ -146,7 +146,7 @@
         "Connections": [
             {
                 "Exit": "Atari Marsh",
-                "Method": "Level 20 && Power 1450 && Defense 1"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -159,7 +159,7 @@
         "Connections": [
             {
                 "Exit": "Atari Marsh Depths",
-                "Method": "Level 20 && Power 1450 && Defense 1"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -188,7 +188,7 @@
         "Connections": [
             {
                 "Exit": "Graveyard Depths",
-                "Method": "Level 50 && Power 2850 && Defense 4"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -209,12 +209,12 @@
         "Connections": [
             {
                 "Exit": "Gamindustri Graveyard",
-                "Method": "Level 50 && Power 2850 && Defense 3"
+                "Method": ""
             }
         ],
         "DLC": 0,
         "ChangeDungeon": null,
-        "AddEnemies": null
+        "AddEnemies": "Plan - Add Enemies: Gamindustri Graveyard"
     },
     {
         "Name": "Graveyard - Oblivion",
@@ -270,7 +270,7 @@
         "Connections": [
             {
                 "Exit": "LAN Castle",
-                "Method": "Level 40 && Power 2950 && Defense 3"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -291,7 +291,7 @@
         "Connections": [
             {
                 "Exit": "LAN Castle Depths",
-                "Method": "Level 40 && Power 2950 && Defense 3"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -312,7 +312,7 @@
         "Connections": [
             {
                 "Exit": "Lowee Global Expo - West",
-                "Method": "Level 10 && Power 950 && Defense 1"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -325,7 +325,7 @@
         "Connections": [
             {
                 "Exit": "Lowee Global Expo - East",
-                "Method": "Level 10 && Power 950 && Defense 1"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -349,12 +349,12 @@
         "AddEnemies": "Plan - Add Enemies: Panan Jungle"
     },
     {
-        "Name": "Powerlevel Island",
+        "Name": "Power",
         "DungeonID": 30,
         "Connections": [],
         "DLC": 0,
-        "ChangeDungeon": "Plan - Change Dungeon: Powerlevel Island",
-        "AddEnemies": "Plan - Add Enemies: Powerlevel Island"
+        "ChangeDungeon": "Plan - Change Dungeon: Power",
+        "AddEnemies": "Plan - Add Enemies: Power"
     },
     {
         "Name": "Rebeat Resort",
@@ -378,7 +378,7 @@
         "Connections": [
             {
                 "Exit": "Severed Dimension",
-                "Method": "Level 30 && Power 1950 && Defense 2"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -391,7 +391,7 @@
         "Connections": [
             {
                 "Exit": "Severed Dimension Depths",
-                "Method": "Level 30 && Power 1950 && Defense 2"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -420,7 +420,7 @@
         "Connections": [
             {
                 "Exit": "Underverse",
-                "Method": "Level 20 && Power 1350 && Defense 1"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -433,7 +433,7 @@
         "Connections": [
             {
                 "Exit": "Underverse Depths",
-                "Method": "Level 20 && Power 1350 && Defense 1"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -462,7 +462,7 @@
         "Connections": [
             {
                 "Exit": "World Labyrinth - 2nd Floor",
-                "Method": "Level 20 && Power 1150 && Defense 1"
+                "Method": ""
             }
         ],
         "DLC": 0,
@@ -475,7 +475,7 @@
         "Connections": [
             {
                 "Exit": "World Labyrinth - 1st Floor",
-                "Method": "Level 20 && Power 1150 && Defense 1"
+                "Method": ""
             }
         ],
         "DLC": 0,
