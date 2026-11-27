@@ -1,0 +1,384 @@
+[
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_USELESS_HERO",
+        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NICHE",
+        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PLUM_MET_PIECE",
+        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PACHINKO",
+        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DL_ONLY",
+        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 5 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 5 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JARGON",
+        "LocationName": "Farm Gatherspot 5 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAONI_BASE",
+        "LocationName": "Farm Gather 1 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_USELESS_HERO",
+        "LocationName": "Farm Gather 1 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STELLAR_FRAMES",
+        "LocationName": "Farm Gather 2 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NICHE",
+        "LocationName": "Farm Gather 2 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LIONS_MANE",
+        "LocationName": "Farm Gather 3 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PACHINKO",
+        "LocationName": "Farm Gather 3 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GREEN_BLOCK",
+        "LocationName": "Farm Gather 4 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DL_ONLY",
+        "LocationName": "Farm Gather 4 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAONI_BASE",
+        "LocationName": "Farm Gather 5 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JARGON",
+        "LocationName": "Farm Gather 5 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_YURIYURI",
+        "LocationName": "Farm Gather 1 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JUVENILE_GAME",
+        "LocationName": "Farm Gather 2 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAGICAL_BEAK",
+        "LocationName": "Farm Gather 2 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TPS",
+        "LocationName": "Farm Gather 3 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SOFT_WOLF_FUR",
+        "LocationName": "Farm Gather 3 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FAMOUS_PERSON",
+        "LocationName": "Farm Gather 4 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STRONG_THREAD",
+        "LocationName": "Farm Gather 4 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JOURNEY",
+        "LocationName": "Farm Gather 5 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RED_PETAL",
+        "LocationName": "Farm Gather 5 in World Labyrinth - 2nd Floor",
+        "Region": "World Labyrinth - 2nd Floor",
+        "Requirement": [
+            {
+                "Method": "DungeonState 11 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

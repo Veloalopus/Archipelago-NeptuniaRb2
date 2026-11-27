@@ -1,0 +1,305 @@
+[
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 1 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_THERMODITE",
+        "LocationName": "Farm Gatherspot 1 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SOCCER",
+        "LocationName": "Farm Gatherspot 1 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_THERMODITE",
+        "LocationName": "Farm Gatherspot 2 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PLUMINDIGO_PIECE",
+        "LocationName": "Farm Gatherspot 2 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RANDOM_ENCOUNTERS",
+        "LocationName": "Farm Gatherspot 2 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ROCK",
+        "LocationName": "Farm Gatherspot 3 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 3 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NEAR_FUTURE",
+        "LocationName": "Farm Gatherspot 3 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_THERMODITE",
+        "LocationName": "Farm Gatherspot 4 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRIMSON_STONE",
+        "LocationName": "Farm Gatherspot 4 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COLOR_EDITOR",
+        "LocationName": "Farm Gatherspot 4 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEAT_CLOTH",
+        "LocationName": "Farm Gather 1 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SOCCER",
+        "LocationName": "Farm Gather 1 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BLACK_RIBBON",
+        "LocationName": "Farm Gather 2 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RANDOM_ENCOUNTERS",
+        "LocationName": "Farm Gather 2 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRIMSON_STONE",
+        "LocationName": "Farm Gather 3 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_NEAR_FUTURE",
+        "LocationName": "Farm Gather 3 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PINK_PLATE",
+        "LocationName": "Farm Gather 4 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COLOR_EDITOR",
+        "LocationName": "Farm Gather 4 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WEIRD_SIDEKICK",
+        "LocationName": "Farm Gather 1 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FLAMIN_BONE",
+        "LocationName": "Farm Gather 1 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SPECIAL_PERIPHERAL",
+        "LocationName": "Farm Gather 2 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FIRE_CRYSTAL",
+        "LocationName": "Farm Gather 2 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LOVE",
+        "LocationName": "Farm Gather 3 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_VERY_LARGE_BEAK",
+        "LocationName": "Farm Gather 3 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SERIES",
+        "LocationName": "Farm Gather 4 in Underverse",
+        "Region": "Underverse",
+        "Requirement": [
+            {
+                "Method": "DungeonState 13 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]
