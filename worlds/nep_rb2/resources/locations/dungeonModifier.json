@@ -5,7 +5,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material RADISHER_LEAF"
+                "Method": "Item CHANGE_ITEMS_VIRTUA_FOREST&& Material RADISHER_LEAF"
             }
         ],
         "LocationID": 0,
@@ -57,7 +57,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material PIRANHA_PETAL"
+                "Method": "Item CHANGE_ITEMS_DARKNESS_60 && Material PIRANHA_PETAL"
             }
         ],
         "LocationID": 0,
@@ -96,7 +96,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material GREEN_PLATE"
+                "Method": "Item CHANGE_ITEMS_VIRTUA_FOREST_DEPTHS && Material GREEN_PLATE"
             }
         ],
         "LocationID": 0,
@@ -135,7 +135,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material BOMB_FUSE"
+                "Method": "Item CHANGE_ITEMS_ENDLESS_ZONE && Material BOMB_FUSE"
             }
         ],
         "LocationID": 0,
@@ -174,7 +174,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material BLOCK_NOSE"
+                "Method": "Item CHANGE_ITEMS_MIDCOMPANY && Material BLOCK_NOSE"
             }
         ],
         "LocationID": 0,
@@ -213,7 +213,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material BLUE_PETAL"
+                "Method": "Item CHANGE_ITEMS_SEPTENT_RESORT && Material BLUE_PETAL"
             }
         ],
         "LocationID": 0,
@@ -252,7 +252,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material KUPOKITTY_CLAWS"
+                "Method": "Item CHANGE_ITEMS_LOWEE_GLOBAL_EXPO && Material KUPOKITTY_CLAWS"
             }
         ],
         "LocationID": 0,
@@ -291,7 +291,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material ROUND_ANTENNA"
+                "Method": "Item CHANGE_ITEMS_WORLD_LABYRINTH && Material ROUND_ANTENNA"
             }
         ],
         "LocationID": 0,
@@ -330,7 +330,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material BIRDS__BRONZE_CROWN"
+                "Method": "Item CHANGE_ITEMS_GAPAIN_FIELD && Material BIRDS__BRONZE_CROWN"
             }
         ],
         "LocationID": 0,
@@ -369,7 +369,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material HEAT_CLOTH"
+                "Method": "Item CHANGE_ITEMS_UNDERVERSE && Material HEAT_CLOTH"
             }
         ],
         "LocationID": 0,
@@ -408,7 +408,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material HEART_FRAMES"
+                "Method": "Item CHANGE_ITEMS_SEVERED_DIMENSION && Material HEART_FRAMES"
             }
         ],
         "LocationID": 0,
@@ -447,7 +447,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material SOCCER_BALL"
+                "Method": "Item CHANGE_ITEMS_IRIS_FIELD && Material SOCCER_BALL"
             }
         ],
         "LocationID": 0,
@@ -473,7 +473,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material MATANGOS_SPORES"
+                "Method": "Item CHANGE_ITEMS_ATARI_MARSH && Material MATANGOS_SPORES"
             }
         ],
         "LocationID": 0,
@@ -499,7 +499,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material VENOM_RIBBON"
+                "Method": "Item CHANGE_ITEMS_GAMINDUSTRI_GRAVEYARD && Material VENOM_RIBBON"
             }
         ],
         "LocationID": 0,
@@ -525,7 +525,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material RAINBOW_PETAL"
+                "Method": "Item CHANGE_ITEMS_ARFOIRES_FACTORY && Material RAINBOW_PETAL"
             }
         ],
         "LocationID": 0,
@@ -564,7 +564,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material WHIRLING_TAIL"
+                "Method": "Item CHANGE_ITEMS_LAN_CASTLE && Material WHIRLING_TAIL"
             }
         ],
         "LocationID": 0,
@@ -590,7 +590,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material LETHAL_SPIDER_WEB"
+                "Method": "Item CHANGE_ITEMS_LAN_CASTLE_UNDERGROUND && Material LETHAL_SPIDER_WEB"
             }
         ],
         "LocationID": 0,
@@ -616,7 +616,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material BIRDS_KINGLY_CROWN && Material NEWLY_LAID_EGG"
+                "Method": "Item CHANGE_ITEMS_ICICLE_PATHWAY && Material BIRDS_KINGLY_CROWN && Material NEWLY_LAID_EGG"
             }
         ],
         "LocationID": 0,
@@ -642,7 +642,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material RED_BLOCK"
+                "Method": "Item CHANGE_ITEMS_INFINITE_CORRIDOR && Material RED_BLOCK"
             }
         ],
         "LocationID": 0,
@@ -668,7 +668,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material STALKING_STALK"
+                "Method": "Item CHANGE_ITEMS_JUNK_BOX && Material STALKING_STALK"
             }
         ],
         "LocationID": 0,
@@ -707,7 +707,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material WICKED_HEART"
+                "Method": "Item CHANGE_ITEMS_POWERLEVEL_ISLAND && Material WICKED_HEART"
             }
         ],
         "LocationID": 0,
@@ -733,7 +733,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material SPACE_ANTENNA"
+                "Method": "Item CHANGE_ITEMS_PANAN_JUNGLE && Material SPACE_ANTENNA"
             }
         ],
         "LocationID": 0,
@@ -759,7 +759,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material NICE_ANTENNA"
+                "Method": "Item CHANGE_ITEMS_LOST_RUINS && Material NICE_ANTENNA"
             }
         ],
         "LocationID": 0,
@@ -785,7 +785,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material BOMB_BEARDS"
+                "Method": "Item CHANGE_ITEMS_HELLFIRE_HOLLOW && Material BOMB_BEARDS"
             }
         ],
         "LocationID": 0,
@@ -811,7 +811,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material STAGE_EDITOR"
+                "Method": "Item CHANGE_ITEMS_SUBLIE_ROAD && Material STAGE_EDITOR"
             }
         ],
         "LocationID": 0,
@@ -837,7 +837,7 @@
         "Region": "Plan",
         "Requirement": [
             {
-                "Method": "Item && Material OLD_DRAGON_ORB"
+                "Method": "Item CHANGE_ITEMS_TRINITY_MARSH && Material OLD_DRAGON_ORB"
             }
         ],
         "LocationID": 0,
