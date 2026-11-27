@@ -1,0 +1,462 @@
+[
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 1 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 1 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FREE_SCENARIO",
+        "LocationName": "Farm Gatherspot 1 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 2 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SMALL_CONDUCTOR",
+        "LocationName": "Farm Gatherspot 2 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PIXEL",
+        "LocationName": "Farm Gatherspot 2 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 3 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BOMB_FUSE",
+        "LocationName": "Farm Gatherspot 3 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_AUTO_MAP_DUNGEON",
+        "LocationName": "Farm Gatherspot 3 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 4 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gatherspot 4 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_YANDERE",
+        "LocationName": "Farm Gatherspot 4 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 5 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 5 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_USES_MIC",
+        "LocationName": "Farm Gatherspot 5 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gather 1 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FREE_SCENARIO",
+        "LocationName": "Farm Gather 1 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SMALL_CONDUCTOR",
+        "LocationName": "Farm Gather 2 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PIXEL",
+        "LocationName": "Farm Gather 2 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BOMB_FUSE",
+        "LocationName": "Farm Gather 3 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_AUTO_MAP_DUNGEON",
+        "LocationName": "Farm Gather 3 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GANG_MASK",
+        "LocationName": "Farm Gather 4 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_YANDERE",
+        "LocationName": "Farm Gather 4 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gather 5 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_USES_MIC",
+        "LocationName": "Farm Gather 5 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gather 1 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gather 1 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FREE_SCENARIO",
+        "LocationName": "Farm Gather 1 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gather 2 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SMALL_CONDUCTOR",
+        "LocationName": "Farm Gather 2 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PIXEL",
+        "LocationName": "Farm Gather 2 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gather 3 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BOMB_FUSE",
+        "LocationName": "Farm Gather 3 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_AUTO_MAP_DUNGEON",
+        "LocationName": "Farm Gather 3 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gather 4 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_ORE",
+        "LocationName": "Farm Gather 4 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_YANDERE",
+        "LocationName": "Farm Gather 4 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gather 5 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gather 5 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_USES_MIC",
+        "LocationName": "Farm Gather 5 in Endless Zone",
+        "Region": "Endless Zone",
+        "Requirement": [
+            {
+                "Method": "DungeonState 5 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

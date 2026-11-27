@@ -1,0 +1,292 @@
+[
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 1 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 1 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_METAFICTION",
+        "LocationName": "Farm Gatherspot 1 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gatherspot 2 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 2 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STEALTH",
+        "LocationName": "Farm Gatherspot 2 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gatherspot 3 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAONI_BASE",
+        "LocationName": "Farm Gatherspot 3 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ADVENTURE_RPG",
+        "LocationName": "Farm Gatherspot 3 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 4 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAONI_BASE",
+        "LocationName": "Farm Gatherspot 4 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CORE_USER_ORIENTED",
+        "LocationName": "Farm Gatherspot 4 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERETICAL_JELLY",
+        "LocationName": "Farm Gather 1 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_METAFICTION",
+        "LocationName": "Farm Gather 1 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEART_FRAMES",
+        "LocationName": "Farm Gather 2 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STEALTH",
+        "LocationName": "Farm Gather 2 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HOODLUM_MASK",
+        "LocationName": "Farm Gather 3 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ADVENTURE_RPG",
+        "LocationName": "Farm Gather 3 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ILLEGAL_ROM",
+        "LocationName": "Farm Gather 4 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CORE_USER_ORIENTED",
+        "LocationName": "Farm Gather 4 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRAZY_DIFFICULT",
+        "LocationName": "Farm Gather 1 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHARP_FANG",
+        "LocationName": "Farm Gather 1 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JUMP",
+        "LocationName": "Farm Gather 2 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MONSTER",
+        "LocationName": "Farm Gather 3 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STINKY_MUD",
+        "LocationName": "Farm Gather 3 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ACTION_RPG",
+        "LocationName": "Farm Gather 4 in Severed Dimension Depths",
+        "Region": "Severed Dimension Depths",
+        "Requirement": [
+            {
+                "Method": "DungeonState 16 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

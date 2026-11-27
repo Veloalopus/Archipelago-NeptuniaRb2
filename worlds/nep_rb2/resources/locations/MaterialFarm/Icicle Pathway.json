@@ -1,0 +1,370 @@
+[
+    {
+        "Item": "FARM_IRON_CONCRETE",
+        "LocationName": "Farm Gatherspot 1 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GELID_STONE",
+        "LocationName": "Farm Gatherspot 1 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CHILD_ORIENTED",
+        "LocationName": "Farm Gatherspot 1 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LING_BASE",
+        "LocationName": "Farm Gatherspot 2 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FROSTIMADITE",
+        "LocationName": "Farm Gatherspot 2 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MONSTER",
+        "LocationName": "Farm Gatherspot 2 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LING_BASE",
+        "LocationName": "Farm Gatherspot 3 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GELID_STONE",
+        "LocationName": "Farm Gatherspot 3 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ONE_PLAYER_ONLINE",
+        "LocationName": "Farm Gatherspot 3 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GELID_STONE",
+        "LocationName": "Farm Gatherspot 4 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_CONCRETE",
+        "LocationName": "Farm Gatherspot 4 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STRATEGY",
+        "LocationName": "Farm Gatherspot 4 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_CONCRETE",
+        "LocationName": "Farm Gather 1 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CHILD_ORIENTED",
+        "LocationName": "Farm Gather 1 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FROSTIMADITE",
+        "LocationName": "Farm Gather 2 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MONSTER",
+        "LocationName": "Farm Gather 2 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GELID_STONE",
+        "LocationName": "Farm Gather 3 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ONE_PLAYER_ONLINE",
+        "LocationName": "Farm Gather 3 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FROSTIMADITE",
+        "LocationName": "Farm Gather 4 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STRATEGY",
+        "LocationName": "Farm Gather 4 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_CONCRETE",
+        "LocationName": "Farm Gather 1 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GELID_STONE",
+        "LocationName": "Farm Gather 1 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CHILD_ORIENTED",
+        "LocationName": "Farm Gather 1 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LING_BASE",
+        "LocationName": "Farm Gather 2 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FROSTIMADITE",
+        "LocationName": "Farm Gather 2 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MONSTER",
+        "LocationName": "Farm Gather 2 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LING_BASE",
+        "LocationName": "Farm Gather 3 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GELID_STONE",
+        "LocationName": "Farm Gather 3 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ONE_PLAYER_ONLINE",
+        "LocationName": "Farm Gather 3 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GELID_STONE",
+        "LocationName": "Farm Gather 4 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_IRON_CONCRETE",
+        "LocationName": "Farm Gather 4 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STRATEGY",
+        "LocationName": "Farm Gather 4 in Icicle Pathway",
+        "Region": "Icicle Pathway",
+        "Requirement": [
+            {
+                "Method": "DungeonState 26 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

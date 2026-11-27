@@ -50,12 +50,18 @@ class NepRB2Logic():
     def has_defense(armor:int,state:CollectionState,player:int):
         return state.has(RuleToApNames["ProgressiveGear"]["ARMOR"]["DisplayName"],player,armor)
     
+    def has_material(item:str,state:CollectionState,player:int):
+        return state.has(f"FARM_{item}",player)
+    
     def has_dungeon_state(dungeonId:int,change:int,state:CollectionState,player:int):
         match change:
             case 1:
-                return DungeonIdDict[dungeonId]["ChangeDungeon"] == None or state.has(DungeonIdDict[dungeonId]["ChangeDungeon"],player)
+                return state.has(f"CHANGE_ENEMIES_DUNGEON{dungeonId}",player)
             case 2:
-                return DungeonIdDict[dungeonId]["AddEnemies"] == None or state.has(DungeonIdDict[dungeonId]["AddEnemies"],player)
+                return state.has(f"CHANGE_DUNGEON_DUNGEON{dungeonId}",player)
+            case 3:
+                return state.has(f"CHANGE_LOOT_DUNGEON{dungeonId}",player)
+            
         raise ValueError("Dungeon change value error")            
 
     def has_ApEvent(event:str,state:CollectionState,player:int):

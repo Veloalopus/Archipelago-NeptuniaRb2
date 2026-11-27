@@ -1,0 +1,370 @@
+[
+    {
+        "Item": "FARM_GOLD_ORE",
+        "LocationName": "Farm Gatherspot 1 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 1 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MMO",
+        "LocationName": "Farm Gatherspot 1 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GOLD_ORE",
+        "LocationName": "Farm Gatherspot 2 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GALE_STONE",
+        "LocationName": "Farm Gatherspot 2 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SILHOUETTE",
+        "LocationName": "Farm Gatherspot 2 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GALE_STONE",
+        "LocationName": "Farm Gatherspot 3 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 3 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MEDIAMIX_STRATEGY",
+        "LocationName": "Farm Gatherspot 3 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gatherspot 4 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STORM_STONE",
+        "LocationName": "Farm Gatherspot 4 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STRATEGY_RPG",
+        "LocationName": "Farm Gatherspot 4 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GOLD_ORE",
+        "LocationName": "Farm Gather 1 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MMO",
+        "LocationName": "Farm Gather 1 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GALE_STONE",
+        "LocationName": "Farm Gather 2 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SILHOUETTE",
+        "LocationName": "Farm Gather 2 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STORM_STONE",
+        "LocationName": "Farm Gather 3 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MEDIAMIX_STRATEGY",
+        "LocationName": "Farm Gather 3 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gather 4 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STRATEGY_RPG",
+        "LocationName": "Farm Gather 4 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GOLD_ORE",
+        "LocationName": "Farm Gather 1 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gather 1 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MMO",
+        "LocationName": "Farm Gather 1 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GOLD_ORE",
+        "LocationName": "Farm Gather 2 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GALE_STONE",
+        "LocationName": "Farm Gather 2 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SILHOUETTE",
+        "LocationName": "Farm Gather 2 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_GALE_STONE",
+        "LocationName": "Farm Gather 3 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gather 3 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MEDIAMIX_STRATEGY",
+        "LocationName": "Farm Gather 3 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ERDE_CRYSTAL",
+        "LocationName": "Farm Gather 4 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STORM_STONE",
+        "LocationName": "Farm Gather 4 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STRATEGY_RPG",
+        "LocationName": "Farm Gather 4 in Junk Box",
+        "Region": "Junk Box",
+        "Requirement": [
+            {
+                "Method": "DungeonState 28 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

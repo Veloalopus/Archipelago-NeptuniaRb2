@@ -1,0 +1,239 @@
+[
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 1 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gatherspot 1 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MOTION_CONTROLLER",
+        "LocationName": "Farm Gatherspot 1 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MODEL_4_BASE",
+        "LocationName": "Farm Gatherspot 2 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gatherspot 2 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHOOTER",
+        "LocationName": "Farm Gatherspot 2 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gatherspot 3 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_DATA_CRYSTAL",
+        "LocationName": "Farm Gatherspot 3 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_INCLUDES_VIDEOS",
+        "LocationName": "Farm Gatherspot 3 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_WIND_STONE",
+        "LocationName": "Farm Gather 1 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MOTION_CONTROLLER",
+        "LocationName": "Farm Gather 1 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gather 2 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SHOOTER",
+        "LocationName": "Farm Gather 2 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FILE_CRYSTAL",
+        "LocationName": "Farm Gather 3 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_INCLUDES_VIDEOS",
+        "LocationName": "Farm Gather 3 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_EMOTIONAL_GAME",
+        "LocationName": "Farm Gather 1 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_OLD_MANS_PATHOS",
+        "LocationName": "Farm Gather 1 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MILLION_AIM",
+        "LocationName": "Farm Gather 2 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SOUL_CONTRACT",
+        "LocationName": "Farm Gather 2 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_CRIME_ACTION",
+        "LocationName": "Farm Gather 3 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MYSTERIOUS_PETAL",
+        "LocationName": "Farm Gather 3 in Severed Dimension",
+        "Region": "Severed Dimension",
+        "Requirement": [
+            {
+                "Method": "DungeonState 15 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]

@@ -1,0 +1,371 @@
+[
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 1 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BIRDS_BRONZE_CROWN",
+        "LocationName": "Farm Gatherspot 1 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_INVESTIGATIVE",
+        "LocationName": "Farm Gatherspot 1 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERB",
+        "LocationName": "Farm Gatherspot 2 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 2 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RAT",
+        "LocationName": "Farm Gatherspot 2 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 3 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HERB",
+        "LocationName": "Farm Gatherspot 3 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HANDSOME_MAN",
+        "LocationName": "Farm Gatherspot 3 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 4 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 4 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MIDDLE_SCHOOL",
+        "LocationName": "Farm Gatherspot 4 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gatherspot 5 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gatherspot 5 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PORT",
+        "LocationName": "Farm Gatherspot 5 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HEALING_HERB",
+        "LocationName": "Farm Gather 1 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_INVESTIGATIVE",
+        "LocationName": "Farm Gather 1 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COPPER_ORE",
+        "LocationName": "Farm Gather 2 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_RAT",
+        "LocationName": "Farm Gather 2 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BIRDS_BRONZE_CROWN",
+        "LocationName": "Farm Gather 3 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_HANDSOME_MAN",
+        "LocationName": "Farm Gather 3 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_SUNFLOWERY_SEED",
+        "LocationName": "Farm Gather 4 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MIDDLE_SCHOOL",
+        "LocationName": "Farm Gather 4 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PUMPKIN_LANTERN",
+        "LocationName": "Farm Gather 5 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_PORT",
+        "LocationName": "Farm Gather 5 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_FEMALE_ORIENTED",
+        "LocationName": "Farm Gather 1 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_JET_BLACK_SCALE",
+        "LocationName": "Farm Gather 1 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_COMBO_FOCUS",
+        "LocationName": "Farm Gather 2 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TINY_OUTFIT",
+        "LocationName": "Farm Gather 2 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MAHJONG",
+        "LocationName": "Farm Gather 3 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_MOE_BURNIN",
+        "LocationName": "Farm Gather 4 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_ILLEGAL_CONDUCTOR",
+        "LocationName": "Farm Gather 4 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_BATTLE_STRATEGY",
+        "LocationName": "Farm Gather 5 in Gapain Field",
+        "Region": "Gapain Field",
+        "Requirement": [
+            {
+                "Method": "DungeonState 12 1"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    }
+]
