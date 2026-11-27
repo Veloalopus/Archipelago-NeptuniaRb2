@@ -68,7 +68,7 @@ class NepRb2World(World):
         if self.options.random_character.value > 0:
             starting_character = self.random.choice(list(ApNamesToRule["Character"].keys()))
         else:
-            starting_character = "Character - Neptune"
+            starting_character = "Character - Nepgear"
         self.item_quantities[starting_character] = -1
         self.multiworld.push_precollected(self.create_item(starting_character))
 
