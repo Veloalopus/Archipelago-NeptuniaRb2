@@ -1,8 +1,10 @@
 [
     {
         "Item": "FARM_GLOWGRASS",
-        "LocationName": "Farm Gatherspot 1 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "Farm Gatherspot 1 in LAN Castle ItemID:703",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -10,8 +12,10 @@
     },
     {
         "Item": "FARM_DENSE_EARTH_STONE",
-        "LocationName": "Farm Gatherspot 1 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "Farm Gatherspot 1 in LAN Castle ItemID:720",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -19,8 +23,10 @@
     },
     {
         "Item": "FARM_STRATEGIC_SMARTS",
-        "LocationName": "Farm Gatherspot 1 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "Farm Gatherspot 1 in LAN Castle ItemID:4105",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -28,8 +34,10 @@
     },
     {
         "Item": "FARM_THERMODITE",
-        "LocationName": "Farm Gatherspot 2 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "Farm Gatherspot 2 in LAN Castle ItemID:711",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -37,8 +45,10 @@
     },
     {
         "Item": "FARM_ICE_STONE",
-        "LocationName": "Farm Gatherspot 2 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "Farm Gatherspot 2 in LAN Castle ItemID:714",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -46,8 +56,10 @@
     },
     {
         "Item": "FARM_AUTO_SAVE",
-        "LocationName": "Farm Gatherspot 2 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "Farm Gatherspot 2 in LAN Castle ItemID:4227",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -55,8 +67,10 @@
     },
     {
         "Item": "FARM_GOLD_ORE",
-        "LocationName": "Farm Gatherspot 3 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "Farm Gatherspot 3 in LAN Castle ItemID:709",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -64,8 +78,10 @@
     },
     {
         "Item": "FARM_WIND_STONE",
-        "LocationName": "Farm Gatherspot 3 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "Farm Gatherspot 3 in LAN Castle ItemID:717",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -73,8 +89,10 @@
     },
     {
         "Item": "FARM_CRAZY_DIFFICULT",
-        "LocationName": "Farm Gatherspot 3 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "Farm Gatherspot 3 in LAN Castle ItemID:4270",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -82,8 +100,10 @@
     },
     {
         "Item": "FARM_ICE_STONE",
-        "LocationName": "Farm Gather 1 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Change Items] Farm Gather 1 in LAN Castle ItemID:714",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 22 3"
@@ -95,8 +115,10 @@
     },
     {
         "Item": "FARM_STRATEGIC_SMARTS",
-        "LocationName": "Farm Gather 1 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Change Items] Farm Gather 1 in LAN Castle ItemID:4105",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 22 3"
@@ -108,8 +130,10 @@
     },
     {
         "Item": "FARM_WIND_STONE",
-        "LocationName": "Farm Gather 2 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Change Items] Farm Gather 2 in LAN Castle ItemID:717",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 22 3"
@@ -121,8 +145,10 @@
     },
     {
         "Item": "FARM_AUTO_SAVE",
-        "LocationName": "Farm Gather 2 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Change Items] Farm Gather 2 in LAN Castle ItemID:4227",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 22 3"
@@ -134,8 +160,10 @@
     },
     {
         "Item": "FARM_DENSE_EARTH_STONE",
-        "LocationName": "Farm Gather 3 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Change Items] Farm Gather 3 in LAN Castle ItemID:720",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 22 3"
@@ -147,8 +175,10 @@
     },
     {
         "Item": "FARM_CRAZY_DIFFICULT",
-        "LocationName": "Farm Gather 3 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Change Items] Farm Gather 3 in LAN Castle ItemID:4270",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 22 3"
@@ -160,11 +190,13 @@
     },
     {
         "Item": "FARM_RUMBLE",
-        "LocationName": "Farm Gather 1 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in LAN Castle ItemID:4225",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 22 1"
+                "Method": "DungeonState 22 2"
             }
         ],
         "LocationID": 0,
@@ -173,11 +205,13 @@
     },
     {
         "Item": "FARM_SUPER_HARD_SCALE",
-        "LocationName": "Farm Gather 1 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in LAN Castle ItemID:961",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 22 1"
+                "Method": "DungeonState 22 2"
             }
         ],
         "LocationID": 0,
@@ -186,11 +220,13 @@
     },
     {
         "Item": "FARM_ANIME",
-        "LocationName": "Farm Gather 2 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in LAN Castle ItemID:4185",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 22 1"
+                "Method": "DungeonState 22 2"
             }
         ],
         "LocationID": 0,
@@ -199,11 +235,13 @@
     },
     {
         "Item": "FARM_MAGICAL_JELLY",
-        "LocationName": "Farm Gather 2 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in LAN Castle ItemID:812",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 22 1"
+                "Method": "DungeonState 22 2"
             }
         ],
         "LocationID": 0,
@@ -212,11 +250,13 @@
     },
     {
         "Item": "FARM_REMAKE",
-        "LocationName": "Farm Gather 3 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in LAN Castle ItemID:4140",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 22 1"
+                "Method": "DungeonState 22 2"
             }
         ],
         "LocationID": 0,
@@ -225,11 +265,13 @@
     },
     {
         "Item": "FARM_NEGATIVE_ROOT",
-        "LocationName": "Farm Gather 3 in LAN Castle",
-        "Region": "LAN Castle",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in LAN Castle ItemID:964",
+        "Region": [
+            "LAN Castle"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 22 1"
+                "Method": "DungeonState 22 2"
             }
         ],
         "LocationID": 0,

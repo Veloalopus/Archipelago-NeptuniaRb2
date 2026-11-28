@@ -1,8 +1,10 @@
 [
     {
         "Item": "FARM_GOLD_ORE",
-        "LocationName": "Farm Gatherspot 1 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "Farm Gatherspot 1 in LAN Castle - Underground ItemID:709",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -10,8 +12,10 @@
     },
     {
         "Item": "FARM_ORICHALCUM",
-        "LocationName": "Farm Gatherspot 1 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "Farm Gatherspot 1 in LAN Castle - Underground ItemID:710",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -19,8 +23,10 @@
     },
     {
         "Item": "FARM_GIRL_GAME",
-        "LocationName": "Farm Gatherspot 1 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "Farm Gatherspot 1 in LAN Castle - Underground ItemID:4123",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -28,8 +34,10 @@
     },
     {
         "Item": "FARM_CRIMSON_STONE",
-        "LocationName": "Farm Gatherspot 2 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "Farm Gatherspot 2 in LAN Castle - Underground ItemID:712",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -37,8 +45,10 @@
     },
     {
         "Item": "FARM_FIERODITE",
-        "LocationName": "Farm Gatherspot 2 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "Farm Gatherspot 2 in LAN Castle - Underground ItemID:713",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -46,8 +56,10 @@
     },
     {
         "Item": "FARM_POLYGON",
-        "LocationName": "Farm Gatherspot 2 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "Farm Gatherspot 2 in LAN Castle - Underground ItemID:4184",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -55,8 +67,10 @@
     },
     {
         "Item": "FARM_ORICHALCUM",
-        "LocationName": "Farm Gatherspot 3 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "Farm Gatherspot 3 in LAN Castle - Underground ItemID:710",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -64,8 +78,10 @@
     },
     {
         "Item": "FARM_GOLD_ORE",
-        "LocationName": "Farm Gatherspot 3 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "Farm Gatherspot 3 in LAN Castle - Underground ItemID:709",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -73,8 +89,10 @@
     },
     {
         "Item": "FARM_HISTORY",
-        "LocationName": "Farm Gatherspot 3 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "Farm Gatherspot 3 in LAN Castle - Underground ItemID:4264",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -82,8 +100,10 @@
     },
     {
         "Item": "FARM_FIERODITE",
-        "LocationName": "Farm Gather 1 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "[Change Items] Farm Gather 1 in LAN Castle - Underground ItemID:713",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 25 3"
@@ -95,8 +115,10 @@
     },
     {
         "Item": "FARM_GIRL_GAME",
-        "LocationName": "Farm Gather 1 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "[Change Items] Farm Gather 1 in LAN Castle - Underground ItemID:4123",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 25 3"
@@ -108,8 +130,10 @@
     },
     {
         "Item": "FARM_WORLD_TREE_LEAF",
-        "LocationName": "Farm Gather 2 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "[Change Items] Farm Gather 2 in LAN Castle - Underground ItemID:705",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 25 3"
@@ -121,8 +145,10 @@
     },
     {
         "Item": "FARM_POLYGON",
-        "LocationName": "Farm Gather 2 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "[Change Items] Farm Gather 2 in LAN Castle - Underground ItemID:4184",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 25 3"
@@ -134,8 +160,10 @@
     },
     {
         "Item": "FARM_WORLD_TREE_LEAF",
-        "LocationName": "Farm Gather 3 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "[Change Items] Farm Gather 3 in LAN Castle - Underground ItemID:705",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 25 3"
@@ -147,128 +175,13 @@
     },
     {
         "Item": "FARM_HISTORY",
-        "LocationName": "Farm Gather 3 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
+        "LocationName": "[Change Items] Farm Gather 3 in LAN Castle - Underground ItemID:4264",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 25 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_GOLD_ORE",
-        "LocationName": "Farm Gather 1 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
-        "Requirement": [
-            {
-                "Method": "DungeonState 25 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_ORICHALCUM",
-        "LocationName": "Farm Gather 1 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
-        "Requirement": [
-            {
-                "Method": "DungeonState 25 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_GIRL_GAME",
-        "LocationName": "Farm Gather 1 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
-        "Requirement": [
-            {
-                "Method": "DungeonState 25 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_CRIMSON_STONE",
-        "LocationName": "Farm Gather 2 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
-        "Requirement": [
-            {
-                "Method": "DungeonState 25 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_FIERODITE",
-        "LocationName": "Farm Gather 2 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
-        "Requirement": [
-            {
-                "Method": "DungeonState 25 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_POLYGON",
-        "LocationName": "Farm Gather 2 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
-        "Requirement": [
-            {
-                "Method": "DungeonState 25 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_ORICHALCUM",
-        "LocationName": "Farm Gather 3 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
-        "Requirement": [
-            {
-                "Method": "DungeonState 25 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_GOLD_ORE",
-        "LocationName": "Farm Gather 3 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
-        "Requirement": [
-            {
-                "Method": "DungeonState 25 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_HISTORY",
-        "LocationName": "Farm Gather 3 in LAN Castle - Underground",
-        "Region": "LAN Castle - Underground",
-        "Requirement": [
-            {
-                "Method": "DungeonState 25 1"
             }
         ],
         "LocationID": 0,

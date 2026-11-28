@@ -288,8 +288,8 @@
 {
     "Name":"ARMOR",
     "DisplayName":"Progressive Armor",
-    "Default_Quantity": 5,
-    "Maximum_Quantity": 5,
+    "Default_Quantity": 6,
+    "Maximum_Quantity": 6,
     "Classification": "progression",
     "Weight": 100,
     "ID": 24,

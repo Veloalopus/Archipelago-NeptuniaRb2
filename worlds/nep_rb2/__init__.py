@@ -26,7 +26,7 @@ class NepRb2World(World):
     ut_can_gen_without_yaml = True
     options: NepRb2Options
     options_dataclass = NepRb2Options
-    location_name_to_id = {loc_data["LocationName"]: loc_data["LocationID"] for loc_data in loadLocations()}
+    location_name_to_id = {loc_data["LocationName"]: loc_data["LocationID"] for loc_data in loadLocations if loc_data["LocationID"] != 0}
 
     item_name_to_id = {name: data.code for name, data in item_table.items()}
     item_pool: list[NepRb2Item] = []

@@ -384,7 +384,6 @@
         "Group": "Plan",
         "DLC": 0
     },
-[
     {
         "Name": "CHANGE_ITEMS_VIRTUA_FOREST",
         "DisplayName": "Item Change - Virtua Forest",
@@ -393,7 +392,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 604,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -404,7 +403,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 605,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -415,7 +414,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 606,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -426,7 +425,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 607,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -437,7 +436,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 608,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -448,7 +447,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 609,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -459,7 +458,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 610,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -470,7 +469,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 611,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -481,7 +480,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 612,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -492,7 +491,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 613,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -503,7 +502,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 614,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -514,7 +513,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 615,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -525,7 +524,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 616,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -536,7 +535,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 617,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -547,7 +546,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 618,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -558,7 +557,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 619,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -569,7 +568,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 620,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -580,7 +579,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 622,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -591,7 +590,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 623,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -602,7 +601,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 624,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -613,7 +612,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 625,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -624,7 +623,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 626,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -635,7 +634,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 627,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -646,7 +645,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 628,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -657,7 +656,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 629,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -668,7 +667,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 630,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     },
     {
@@ -679,8 +678,7 @@
         "Classification": "progression",
         "Weight": 100,
         "ID": 631,
-        "Group": "Change",
+        "Group": "Plan",
         "DLC": 0
     }
-]
 ]

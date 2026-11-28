@@ -1,8 +1,10 @@
 [
     {
         "Item": "FARM_DATA_CRYSTAL",
-        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 2nd Floor ItemID:726",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -10,8 +12,10 @@
     },
     {
         "Item": "FARM_MODEL_4_BASE",
-        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 2nd Floor ItemID:729",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -19,8 +23,10 @@
     },
     {
         "Item": "FARM_USELESS_HERO",
-        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 1 in World Labyrinth - 2nd Floor ItemID:4173",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -28,8 +34,10 @@
     },
     {
         "Item": "FARM_DATA_CRYSTAL",
-        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 2nd Floor ItemID:726",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -37,8 +45,10 @@
     },
     {
         "Item": "FARM_COPPER_ORE",
-        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 2nd Floor ItemID:707",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -46,8 +56,10 @@
     },
     {
         "Item": "FARM_NICHE",
-        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 2 in World Labyrinth - 2nd Floor ItemID:4253",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -55,8 +67,10 @@
     },
     {
         "Item": "FARM_COPPER_ORE",
-        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 2nd Floor ItemID:707",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -64,8 +78,10 @@
     },
     {
         "Item": "FARM_PLUM_MET_PIECE",
-        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 2nd Floor ItemID:843",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -73,8 +89,10 @@
     },
     {
         "Item": "FARM_PACHINKO",
-        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 3 in World Labyrinth - 2nd Floor ItemID:4142",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -82,8 +100,10 @@
     },
     {
         "Item": "FARM_COPPER_ORE",
-        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 2nd Floor ItemID:707",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -91,8 +111,10 @@
     },
     {
         "Item": "FARM_DATA_CRYSTAL",
-        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 2nd Floor ItemID:726",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -100,8 +122,10 @@
     },
     {
         "Item": "FARM_DL_ONLY",
-        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 4 in World Labyrinth - 2nd Floor ItemID:4229",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -109,8 +133,10 @@
     },
     {
         "Item": "FARM_MODEL_4_BASE",
-        "LocationName": "Farm Gatherspot 5 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 5 in World Labyrinth - 2nd Floor ItemID:729",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -118,8 +144,10 @@
     },
     {
         "Item": "FARM_DATA_CRYSTAL",
-        "LocationName": "Farm Gatherspot 5 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 5 in World Labyrinth - 2nd Floor ItemID:726",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -127,8 +155,10 @@
     },
     {
         "Item": "FARM_JARGON",
-        "LocationName": "Farm Gatherspot 5 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "Farm Gatherspot 5 in World Labyrinth - 2nd Floor ItemID:4279",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -136,8 +166,10 @@
     },
     {
         "Item": "FARM_MAONI_BASE",
-        "LocationName": "Farm Gather 1 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Change Items] Farm Gather 1 in World Labyrinth - 2nd Floor ItemID:730",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 11 3"
@@ -149,8 +181,10 @@
     },
     {
         "Item": "FARM_USELESS_HERO",
-        "LocationName": "Farm Gather 1 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Change Items] Farm Gather 1 in World Labyrinth - 2nd Floor ItemID:4173",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 11 3"
@@ -162,8 +196,10 @@
     },
     {
         "Item": "FARM_STELLAR_FRAMES",
-        "LocationName": "Farm Gather 2 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Change Items] Farm Gather 2 in World Labyrinth - 2nd Floor ItemID:898",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 11 3"
@@ -175,8 +211,10 @@
     },
     {
         "Item": "FARM_NICHE",
-        "LocationName": "Farm Gather 2 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Change Items] Farm Gather 2 in World Labyrinth - 2nd Floor ItemID:4253",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 11 3"
@@ -188,8 +226,10 @@
     },
     {
         "Item": "FARM_LIONS_MANE",
-        "LocationName": "Farm Gather 3 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Change Items] Farm Gather 3 in World Labyrinth - 2nd Floor ItemID:830",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 11 3"
@@ -201,8 +241,10 @@
     },
     {
         "Item": "FARM_PACHINKO",
-        "LocationName": "Farm Gather 3 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Change Items] Farm Gather 3 in World Labyrinth - 2nd Floor ItemID:4142",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 11 3"
@@ -214,8 +256,10 @@
     },
     {
         "Item": "FARM_GREEN_BLOCK",
-        "LocationName": "Farm Gather 4 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Change Items] Farm Gather 4 in World Labyrinth - 2nd Floor ItemID:840",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 11 3"
@@ -227,8 +271,10 @@
     },
     {
         "Item": "FARM_DL_ONLY",
-        "LocationName": "Farm Gather 4 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Change Items] Farm Gather 4 in World Labyrinth - 2nd Floor ItemID:4229",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 11 3"
@@ -240,8 +286,10 @@
     },
     {
         "Item": "FARM_MAONI_BASE",
-        "LocationName": "Farm Gather 5 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Change Items] Farm Gather 5 in World Labyrinth - 2nd Floor ItemID:730",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 11 3"
@@ -253,8 +301,10 @@
     },
     {
         "Item": "FARM_JARGON",
-        "LocationName": "Farm Gather 5 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Change Items] Farm Gather 5 in World Labyrinth - 2nd Floor ItemID:4279",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 11 3"
@@ -266,11 +316,13 @@
     },
     {
         "Item": "FARM_YURIYURI",
-        "LocationName": "Farm Gather 1 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in World Labyrinth - 2nd Floor ItemID:4247",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 11 1"
+                "Method": "DungeonState 11 2"
             }
         ],
         "LocationID": 0,
@@ -279,11 +331,13 @@
     },
     {
         "Item": "FARM_JUVENILE_GAME",
-        "LocationName": "Farm Gather 2 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in World Labyrinth - 2nd Floor ItemID:4211",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 11 1"
+                "Method": "DungeonState 11 2"
             }
         ],
         "LocationID": 0,
@@ -292,11 +346,13 @@
     },
     {
         "Item": "FARM_MAGICAL_BEAK",
-        "LocationName": "Farm Gather 2 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in World Labyrinth - 2nd Floor ItemID:944",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 11 1"
+                "Method": "DungeonState 11 2"
             }
         ],
         "LocationID": 0,
@@ -305,11 +361,13 @@
     },
     {
         "Item": "FARM_TPS",
-        "LocationName": "Farm Gather 3 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in World Labyrinth - 2nd Floor ItemID:4156",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 11 1"
+                "Method": "DungeonState 11 2"
             }
         ],
         "LocationID": 0,
@@ -318,11 +376,13 @@
     },
     {
         "Item": "FARM_SOFT_WOLF_FUR",
-        "LocationName": "Farm Gather 3 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in World Labyrinth - 2nd Floor ItemID:942",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 11 1"
+                "Method": "DungeonState 11 2"
             }
         ],
         "LocationID": 0,
@@ -331,11 +391,13 @@
     },
     {
         "Item": "FARM_FAMOUS_PERSON",
-        "LocationName": "Farm Gather 4 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in World Labyrinth - 2nd Floor ItemID:4161",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 11 1"
+                "Method": "DungeonState 11 2"
             }
         ],
         "LocationID": 0,
@@ -344,11 +406,13 @@
     },
     {
         "Item": "FARM_STRONG_THREAD",
-        "LocationName": "Farm Gather 4 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in World Labyrinth - 2nd Floor ItemID:924",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 11 1"
+                "Method": "DungeonState 11 2"
             }
         ],
         "LocationID": 0,
@@ -357,11 +421,13 @@
     },
     {
         "Item": "FARM_JOURNEY",
-        "LocationName": "Farm Gather 5 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Changed Dungeon] Farm Gather 5 in World Labyrinth - 2nd Floor ItemID:4266",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 11 1"
+                "Method": "DungeonState 11 2"
             }
         ],
         "LocationID": 0,
@@ -370,11 +436,13 @@
     },
     {
         "Item": "FARM_RED_PETAL",
-        "LocationName": "Farm Gather 5 in World Labyrinth - 2nd Floor",
-        "Region": "World Labyrinth - 2nd Floor",
+        "LocationName": "[Changed Dungeon] Farm Gather 5 in World Labyrinth - 2nd Floor ItemID:864",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 11 1"
+                "Method": "DungeonState 11 2"
             }
         ],
         "LocationID": 0,

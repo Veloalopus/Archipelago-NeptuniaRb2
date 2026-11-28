@@ -54,6 +54,17 @@ class NepRB2Logic():
         return state.has(f"FARM_{item}",player)
     
     def has_dungeon_state(dungeonId:int,change:int,state:CollectionState,player:int):
+        replace = {9:8,
+                   11:10,
+                   14:13,
+                   16:15,
+                   19:18,
+                   24:20,
+                   23:22
+                   }
+        if dungeonId in replace:
+            dungeonId = replace[dungeonId]
+
         match change:
             case 1:
                 return state.has(f"CHANGE_ENEMIES_DUNGEON{dungeonId}",player)

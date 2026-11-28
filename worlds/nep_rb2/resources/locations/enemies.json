@@ -106,6 +106,36 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Eggplant Rider",
+        "Region": [
+            "Arfoire's Factory"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2600 && Defense 3 && DungeonState 21 1"
+            }
+        ],
+        "LocationID": 230,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Deus Ex Machina",
+        "Region": [
+            "Arfoire's Factory"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2600 && Defense 3 && DungeonState 21 1"
+            }
+        ],
+        "LocationID": 231,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Harevader",
         "Region": [
             "Atari Marsh Depths"
@@ -288,6 +318,38 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Obese Dogoo",
+        "Region": [
+            "Atari Marsh",
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2750 && Defense 3 && (DungeonState 18 1 || DungeonState 19 1)"
+            }
+        ],
+        "LocationID": 208,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Undisputed Peon",
+        "Region": [
+            "Atari Marsh",
+            "Atari Marsh Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2750 && Defense 3 && (DungeonState 18 1 || DungeonState 19 1)"
+            }
+        ],
+        "LocationID": 209,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Pixelvader",
         "Region": [
             "Darkness 60"
@@ -411,6 +473,36 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Huge Dogoo",
+        "Region": [
+            "Endless Zone"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 20 && Power 650 && Defense 2 && DungeonState 5 1"
+            }
+        ],
+        "LocationID": 127,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Cyber Whale",
+        "Region": [
+            "Endless Zone"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 20 && Power 650 && Defense 2 && DungeonState 5 1"
+            }
+        ],
+        "LocationID": 128,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Swinevader",
         "Region": [
             "Gamindustri Graveyard"
@@ -481,6 +573,36 @@
             }
         ],
         "LocationID": 220,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - God of Woe",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 20 1"
+            }
+        ],
+        "LocationID": 221,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Rival Craft",
+        "Region": [
+            "Gamindustri Graveyard"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 20 1"
+            }
+        ],
+        "LocationID": 222,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -576,6 +698,141 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Death Stalker",
+        "Region": [
+            "Gapain Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 1850 && Defense 3 && DungeonState 12 2"
+            }
+        ],
+        "LocationID": 378,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Death Stalker",
+        "Region": [
+            "Gapain Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 1850 && Defense 3 && DungeonState 12 2"
+            }
+        ],
+        "LocationID": 379,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Speckle",
+        "Region": [
+            "Gapain Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 1850 && Defense 3 && DungeonState 12 2"
+            }
+        ],
+        "LocationID": 380,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Speckle",
+        "Region": [
+            "Gapain Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 1850 && Defense 3 && DungeonState 12 2"
+            }
+        ],
+        "LocationID": 381,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - A2 - i",
+        "Region": [
+            "Gapain Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 1850 && Defense 3 && DungeonState 12 2"
+            }
+        ],
+        "LocationID": 382,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Crescent Dragon",
+        "Region": [
+            "Gapain Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 60 && Power 2950 && Defense 4 && DungeonState 12 2"
+            }
+        ],
+        "LocationID": 383,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Saint Whale",
+        "Region": [
+            "Gapain Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 60 && Power 2950 && Defense 4 && DungeonState 12 2"
+            }
+        ],
+        "LocationID": 384,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Nurse Binder",
+        "Region": [
+            "Gapain Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1550 && Defense 2 && DungeonState 12 1"
+            }
+        ],
+        "LocationID": 170,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Forest Whale",
+        "Region": [
+            "Gapain Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1550 && Defense 2 && DungeonState 12 1"
+            }
+        ],
+        "LocationID": 171,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Prince Cardbird",
         "Region": [
             "Graveyard Depths"
@@ -637,6 +894,36 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Killachine Mk-2",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3050 && Defense 4 && DungeonState 24 1"
+            }
+        ],
+        "LocationID": 249,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - 1000-Year Turtle",
+        "Region": [
+            "Graveyard Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3050 && Defense 4 && DungeonState 24 1"
+            }
+        ],
+        "LocationID": 250,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Magma Boy",
         "Region": [
             "Hellfire Hollow"
@@ -692,6 +979,51 @@
             }
         ],
         "LocationID": 304,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Blaze Whale",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 90 && Power 4950 && Defense 5 && DungeonState 33 1"
+            }
+        ],
+        "LocationID": 306,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Opportune",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 90 && Power 4950 && Defense 5 && DungeonState 33 1"
+            }
+        ],
+        "LocationID": 307,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Fire Phoenix",
+        "Region": [
+            "Hellfire Hollow"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4850 && Defense 5"
+            }
+        ],
+        "LocationID": 305,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -763,10 +1095,40 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 80 && Power 4550 && Defense 5"
+                "Method": "Level 70 && Power 4550 && Defense 5"
             }
         ],
         "LocationID": 260,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Thunderbird",
+        "Region": [
+            "Icicle Pathway"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 4950 && Defense 5 && DungeonState 26 1"
+            }
+        ],
+        "LocationID": 262,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Ice Whale",
+        "Region": [
+            "Icicle Pathway"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 4650 && Defense 5 && DungeonState 26 1"
+            }
+        ],
+        "LocationID": 261,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -823,10 +1185,40 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 80 && Power 4650 && Defense 6"
+                "Method": "Level 80 && Power 4650 && Defense 5"
             }
         ],
         "LocationID": 266,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Horsebird Rider",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4950 && Defense 5 && DungeonState 27 1"
+            }
+        ],
+        "LocationID": 267,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Peacock",
+        "Region": [
+            "Infinite Corridor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4950 && Defense 5 && DungeonState 27 1"
+            }
+        ],
+        "LocationID": 268,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -907,6 +1299,36 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Child Whale",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1950 && Defense 3 && DungeonState 17 1"
+            }
+        ],
+        "LocationID": 200,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Panzer",
+        "Region": [
+            "Iris Field"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1950 && Defense 3 && DungeonState 17 1"
+            }
+        ],
+        "LocationID": 201,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Nanovader",
         "Region": [
             "Junk Box"
@@ -973,10 +1395,40 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 80 && Power 4650 && Defense 5"
+                "Method": "Level 80 && Power 3800 && Defense 4"
             }
         ],
         "LocationID": 273,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - God of Catastrophe",
+        "Region": [
+            "Junk Box"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4750 && Defense 5 && DungeonState 28 1"
+            }
+        ],
+        "LocationID": 274,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tank Type-99",
+        "Region": [
+            "Junk Box"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4950 && Defense 5 && DungeonState 28 1"
+            }
+        ],
+        "LocationID": 275,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -1087,6 +1539,36 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Special Dogoo",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 60 && Power 2450 && Defense 4 && DungeonState 25 1"
+            }
+        ],
+        "LocationID": 254,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Cat Knight",
+        "Region": [
+            "LAN Castle - Underground"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 60 && Power 2450 && Defense 4 && DungeonState 25 1"
+            }
+        ],
+        "LocationID": 255,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Baconvader",
         "Region": [
             "LAN Castle"
@@ -1192,13 +1674,240 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Gargoyle",
+        "Region": [
+            "LAN Castle",
+            "LAN Castle Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2650 && Defense 4 && (DungeonState 22 1 || DungeonState 23 2)"
+            }
+        ],
+        "LocationID": 239,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Okuricap",
+        "Region": [
+            "LAN Castle",
+            "LAN Castle Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2650 && Defense 4 && (DungeonState 22 1 || DungeonState 23 2)"
+            }
+        ],
+        "LocationID": 240,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Lost Boy",
+        "Region": [
+            "LAN Castle Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && (DungeonState 22 2 || DungeonState 23 2)"
+            }
+        ],
+        "LocationID": 412,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Lost Girl",
+        "Region": [
+            "LAN Castle Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && (DungeonState 22 2 || DungeonState 23 2)"
+            }
+        ],
+        "LocationID": 413,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Missile Golem",
+        "Region": [
+            "LAN Castle Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && (DungeonState 22 2 || DungeonState 23 2)"
+            }
+        ],
+        "LocationID": 414,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Missile Golem",
+        "Region": [
+            "LAN Castle Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && (DungeonState 22 2 || DungeonState 23 2)"
+            }
+        ],
+        "LocationID": 415,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Shimamo's Brother",
+        "Region": [
+            "LAN Castle Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2150 && Defense 3 && (DungeonState 22 2 || DungeonState 23 2)"
+            }
+        ],
+        "LocationID": 416,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Magic Dogoo",
+        "Region": [
+            "LAN Castle"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 22 2"
+            }
+        ],
+        "LocationID": 406,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Sentientree",
+        "Region": [
+            "LAN Castle"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 22 2"
+            }
+        ],
+        "LocationID": 407,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Sentientree",
+        "Region": [
+            "LAN Castle"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 22 2"
+            }
+        ],
+        "LocationID": 408,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Lost Dragon",
+        "Region": [
+            "LAN Castle"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4750 && Defense 5 && DungeonState 22 2"
+            }
+        ],
+        "LocationID": 409,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Dreadnaught Dogoo",
+        "Region": [
+            "LAN Castle"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4950 && Defense 5 && DungeonState 22 2"
+            }
+        ],
+        "LocationID": 410,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Next-gen Ricky",
+        "Region": [
+            "LAN Castle"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4750 && Defense 5 && DungeonState 22 2"
+            }
+        ],
+        "LocationID": 411,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Dinosauroid",
+        "Region": [
+            "LAN Castle"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 22 2"
+            }
+        ],
+        "LocationID": 404,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Dinosauroid",
+        "Region": [
+            "LAN Castle"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 22 2"
+            }
+        ],
+        "LocationID": 405,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Custom Bit",
         "Region": [
             "Lost Ruins"
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 4000 && Defense 5"
+                "Method": "Level 50 && Power 2750 && Defense 4"
             }
         ],
         "LocationID": 294,
@@ -1213,7 +1922,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 4000 && Defense 5"
+                "Method": "Level 50 && Power 2750 && Defense 4"
             }
         ],
         "LocationID": 295,
@@ -1228,7 +1937,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 4000 && Defense 5"
+                "Method": "Level 50 && Power 2750 && Defense 4"
             }
         ],
         "LocationID": 296,
@@ -1243,7 +1952,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 4000 && Defense 5"
+                "Method": "Level 50 && Power 2750 && Defense 4"
             }
         ],
         "LocationID": 297,
@@ -1258,10 +1967,40 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 80 && Power 4950 && Defense 6"
+                "Method": "Level 80 && Power 4950 && Defense 5"
             }
         ],
         "LocationID": 298,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Antares",
+        "Region": [
+            "Lost Ruins"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 5000 && Defense 5 && DungeonState 32 1"
+            }
+        ],
+        "LocationID": 299,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Ruins Dragon",
+        "Region": [
+            "Lost Ruins"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 5000 && Defense 5 && DungeonState 32 1"
+            }
+        ],
+        "LocationID": 300,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -1344,6 +2083,66 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Fetigal",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1250 && Defense 2 && DungeonState 8 2"
+            }
+        ],
+        "LocationID": 356,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Lean Tuna",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1250 && Defense 2 && DungeonState 8 2"
+            }
+        ],
+        "LocationID": 357,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Frozen Skull",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1250 && Defense 2 && DungeonState 8 2"
+            }
+        ],
+        "LocationID": 358,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough Ice Fenrir",
+        "Region": [
+            "Lowee Global Expo - East"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1850 && Defense 3 && DungeonState 8 2"
+            }
+        ],
+        "LocationID": 359,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Minivader",
         "Region": [
             "Lowee Global Expo - West"
@@ -1384,6 +2183,96 @@
             }
         ],
         "LocationID": 152,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough Ice Garuda",
+        "Region": [
+            "Lowee Global Expo - West"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 60 && Power 2350 && Defense 3 && (DungeonState 8 2 || DungeonState 9 2)"
+            }
+        ],
+        "LocationID": 360,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough Eggplaladin",
+        "Region": [
+            "Lowee Global Expo - West"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 60 && Power 2350 && Defense 3 && (DungeonState 8 2 || DungeonState 9 2)"
+            }
+        ],
+        "LocationID": 361,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Ice Golem",
+        "Region": [
+            "Lowee Global Expo - West"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1750 && Defense 3 && (DungeonState 8 2 || DungeonState 9 2)"
+            }
+        ],
+        "LocationID": 362,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Ice Golem",
+        "Region": [
+            "Lowee Global Expo - West"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1750 && Defense 3 && (DungeonState 8 2 || DungeonState 9 2)"
+            }
+        ],
+        "LocationID": 363,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - High Heal Dogoo",
+        "Region": [
+            "Lowee Global Expo - West"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1750 && Defense 3 && (DungeonState 8 2 || DungeonState 9 2)"
+            }
+        ],
+        "LocationID": 364,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Magic Stone",
+        "Region": [
+            "Lowee Global Expo - West"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1750 && Defense 3 && (DungeonState 8 2 || DungeonState 9 2)"
+            }
+        ],
+        "LocationID": 365,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -1459,6 +2348,141 @@
             }
         ],
         "LocationID": 133,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Boxbird",
+        "Region": [
+            "Midcompany"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 850 && Defense 2 && DungeonState 6 2"
+            }
+        ],
+        "LocationID": 342,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Fairyfly",
+        "Region": [
+            "Midcompany"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 850 && Defense 2 && DungeonState 6 2"
+            }
+        ],
+        "LocationID": 343,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Fairyfly",
+        "Region": [
+            "Midcompany"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 850 && Defense 2 && DungeonState 6 2"
+            }
+        ],
+        "LocationID": 344,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - SDHC",
+        "Region": [
+            "Midcompany"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 850 && Defense 2 && DungeonState 6 2"
+            }
+        ],
+        "LocationID": 345,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough R4i-SDHC",
+        "Region": [
+            "Midcompany"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1950 && Defense 3 && DungeonState 6 2"
+            }
+        ],
+        "LocationID": 346,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough Killachine",
+        "Region": [
+            "Midcompany"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1950 && Defense 3 && DungeonState 6 2"
+            }
+        ],
+        "LocationID": 347,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough Hero Craft",
+        "Region": [
+            "Midcompany"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1950 && Defense 3 && DungeonState 6 2"
+            }
+        ],
+        "LocationID": 348,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Killmochine",
+        "Region": [
+            "Midcompany"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 20 && Power 950 && Defense 2 && DungeonState 6 1"
+            }
+        ],
+        "LocationID": 134,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Hero Craft",
+        "Region": [
+            "Midcompany"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 20 && Power 950 && Defense 2 && DungeonState 6 1"
+            }
+        ],
+        "LocationID": 135,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -1554,6 +2578,36 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Cat Squirrel Rider",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4950 && Defense 5 && DungeonState 31 1"
+            }
+        ],
+        "LocationID": 292,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Ultra Shampuru",
+        "Region": [
+            "Panan Jungle"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 5250 && Defense 5 && DungeonState 31 1"
+            }
+        ],
+        "LocationID": 293,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Skeleton",
         "Region": [
             "Powerlevel Island"
@@ -1624,6 +2678,204 @@
             }
         ],
         "LocationID": 421,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Mega Turtle",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1750 && Defense 3 && DungeonState 30 1"
+            }
+        ],
+        "LocationID": 422,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Eggplaladin",
+        "Region": [
+            "Powerlevel Island",
+            "Lowee Global Expo - East",
+            "Lowee Global Expo - West"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1750 && Defense 3 && (DungeonState 8 1 || DungeonState 9 1 || DungeonState 30 1)"
+            }
+        ],
+        "LocationID": 149,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Ice Garuda",
+        "Region": [
+            "Lowee Global Expo - East",
+            "Lowee Global Expo - West"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1750 && Defense 3 && (DungeonState 8 1 || DungeonState 9 1)"
+            }
+        ],
+        "LocationID": 148,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Rigvader",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 30 2"
+            }
+        ],
+        "LocationID": 276,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Rigvader",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 30 2"
+            }
+        ],
+        "LocationID": 277,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Watermemon",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 30 2"
+            }
+        ],
+        "LocationID": 279,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Watermemon",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 30 2"
+            }
+        ],
+        "LocationID": 280,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Sergeant Froggy",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 30 2"
+            }
+        ],
+        "LocationID": 278,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Coelacanth",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2750 && Defense 3 && DungeonState 30 2"
+            }
+        ],
+        "LocationID": 281,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Coelacanth",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2750 && Defense 3 && DungeonState 30 2"
+            }
+        ],
+        "LocationID": 282,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Cyber Dolphin",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 4750 && Defense 5 && DungeonState 30 2"
+            }
+        ],
+        "LocationID": 283,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Lizard King",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 4750 && Defense 5 && DungeonState 30 2"
+            }
+        ],
+        "LocationID": 284,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Cerberus",
+        "Region": [
+            "Powerlevel Island"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4950 && Defense 5 && DungeonState 30 2"
+            }
+        ],
+        "LocationID": 285,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -1706,6 +2958,36 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Boss Lizard",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 20 && Power 850 && Defense 1 && DungeonState 4 1"
+            }
+        ],
+        "LocationID": 123,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Crazy Buff Shampuru",
+        "Region": [
+            "Rebeat Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 20 && Power 850 && Defense 1 && DungeonState 4 1"
+            }
+        ],
+        "LocationID": 124,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - West Point",
         "Region": [
             "Septent Resort"
@@ -1776,6 +3058,141 @@
             }
         ],
         "LocationID": 140,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - King Boxbird",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1750 && Defense 2 && DungeonState 7 2"
+            }
+        ],
+        "LocationID": 349,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Penguin",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1750 && Defense 2 && DungeonState 7 2"
+            }
+        ],
+        "LocationID": 350,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Rafflesia",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1750 && Defense 2 && DungeonState 7 2"
+            }
+        ],
+        "LocationID": 351,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Rafflesia",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1750 && Defense 2 && DungeonState 7 2"
+            }
+        ],
+        "LocationID": 352,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - 1000 Year Dolphin",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 60 && Power 3650 && Defense 4 && DungeonState 7 2"
+            }
+        ],
+        "LocationID": 353,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Blue Whale",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 60 && Power 3650 && Defense 4 && DungeonState 7 2"
+            }
+        ],
+        "LocationID": 354,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Volcano Turtle",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3950 && Defense 4 && DungeonState 7 2"
+            }
+        ],
+        "LocationID": 355,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Whale",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1650 && Defense 2 && DungeonState 7 1"
+            }
+        ],
+        "LocationID": 141,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Turtle",
+        "Region": [
+            "Septent Resort"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 1650 && Defense 2 && DungeonState 7 1"
+            }
+        ],
+        "LocationID": 142,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -1924,7 +3341,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 80 && Power 4950 && Defense 5"
+                "Method": "Level 80 && Power 4350 && Defense 5"
             }
         ],
         "LocationID": 308,
@@ -1939,7 +3356,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 80 && Power 4950 && Defense 5"
+                "Method": "Level 80 && Power 4350 && Defense 5"
             }
         ],
         "LocationID": 310,
@@ -1969,7 +3386,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 80 && Power 4950 && Defense 5"
+                "Method": "Level 80 && Power 4350 && Defense 5"
             }
         ],
         "LocationID": 309,
@@ -1984,10 +3401,40 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 90 && Power 5450 && Defense 6"
+                "Method": "Level 90 && Power 5000 && Defense 5"
             }
         ],
         "LocationID": 311,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Yayozu Hinokami",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 90 && Power 6500 && Defense 5 && DungeonState 34 1"
+            }
+        ],
+        "LocationID": 312,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Dominance Machine",
+        "Region": [
+            "Sublie Road"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 90 && Power 6500 && Defense 5 && DungeonState 34 1"
+            }
+        ],
+        "LocationID": 313,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -2078,6 +3525,36 @@
             }
         ],
         "LocationID": 319,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Unplanned Dogoo",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 90 && Power 6750 && Defense 5 && DungeonState 35 1"
+            }
+        ],
+        "LocationID": 320,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Legacy",
+        "Region": [
+            "Trinity Marsh"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 90 && Power 6750 && Defense 5 && DungeonState 35 1"
+            }
+        ],
+        "LocationID": 321,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -2213,6 +3690,204 @@
             }
         ],
         "LocationID": 176,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Lost Soldier",
+        "Region": [
+            "Underverse",
+            "Underverse Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1950 && Defense 3 && (DungeonState 13 1 || DungeonState 14 1)"
+            }
+        ],
+        "LocationID": 177,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Achilles",
+        "Region": [
+            "Underverse",
+            "Underverse Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 1950 && Defense 3 && (DungeonState 13 1 || DungeonState 14 1)"
+            }
+        ],
+        "LocationID": 178,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough Lost Soldier",
+        "Region": [
+            "Underverse",
+            "Underverse Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2750 && Defense 3 && (DungeonState 13 2 || DungeonState 14 2)"
+            }
+        ],
+        "LocationID": 391,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Blaze Golem",
+        "Region": [
+            "Underverse"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+            }
+        ],
+        "LocationID": 385,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Blaze Golem",
+        "Region": [
+            "Underverse"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+            }
+        ],
+        "LocationID": 386,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Rukh",
+        "Region": [
+            "Underverse"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+            }
+        ],
+        "LocationID": 387,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Rukh",
+        "Region": [
+            "Underverse"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+            }
+        ],
+        "LocationID": 388,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Volcano Crab",
+        "Region": [
+            "Underverse"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+            }
+        ],
+        "LocationID": 423,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Flame Skeleton",
+        "Region": [
+            "Underverse"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+            }
+        ],
+        "LocationID": 389,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Mega Spider",
+        "Region": [
+            "Underverse"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+            }
+        ],
+        "LocationID": 425,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Numb Dogoo",
+        "Region": [
+            "Underverse"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+            }
+        ],
+        "LocationID": 426,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough Flame Fenrir",
+        "Region": [
+            "Underverse Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 2350 && Defense 3 && (DungeonState 13 2 || DungeonState 14 2)"
+            }
+        ],
+        "LocationID": 390,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough Achilles",
+        "Region": [
+            "Underverse Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 60 && Power 3150 && Defense 3 && (DungeonState 13 2 || DungeonState 14 2)"
+            }
+        ],
+        "LocationID": 392,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -2444,6 +4119,131 @@
     },
     {
         "Item": "",
+        "LocationName": "Enemy - Dogone",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 10 2"
+            }
+        ],
+        "LocationID": 366,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Hachibei",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 10 2"
+            }
+        ],
+        "LocationID": 367,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tom",
+        "Region": [
+            "World Labyrinth - 1st Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 10 2"
+            }
+        ],
+        "LocationID": 368,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Hyakushiki Weapon",
+        "Region": [
+            "World Labyrinth - 1st Floor",
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4950 && Defense 5 && (DungeonState 10 2 || DungeonState 11 2)"
+            }
+        ],
+        "LocationID": 369,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Magatsu Hinokami",
+        "Region": [
+            "World Labyrinth - 1st Floor",
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4950 && Defense 5 && (DungeonState 10 2 || DungeonState 11 2)"
+            }
+        ],
+        "LocationID": 370,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Fomalhaut",
+        "Region": [
+            "World Labyrinth - 1st Floor",
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 80 && Power 4950 && Defense 5 && (DungeonState 10 2 || DungeonState 11 2)"
+            }
+        ],
+        "LocationID": 371,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Sealed Calamity",
+        "Region": [
+            "World Labyrinth - 1st Floor",
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 2150 && Defense 3 && (DungeonState 10 1 || DungeonState 11 1)"
+            }
+        ],
+        "LocationID": 157,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Deneb",
+        "Region": [
+            "World Labyrinth - 1st Floor",
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 2150 && Defense 3 && (DungeonState 10 1 || DungeonState 11 1)"
+            }
+        ],
+        "LocationID": 158,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
         "LocationName": "Enemy - Lionvader",
         "Region": [
             "World Labyrinth - 2nd Floor"
@@ -2499,6 +4299,96 @@
             }
         ],
         "LocationID": 162,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Nue",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3650 && Defense 4 && (DungeonState 10 2 || DungeonState 11 2)"
+            }
+        ],
+        "LocationID": 372,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Nue",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3650 && Defense 4 && (DungeonState 10 2 || DungeonState 11 2)"
+            }
+        ],
+        "LocationID": 373,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Gray Wolf",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3650 && Defense 4 && (DungeonState 10 2 || DungeonState 11 2)"
+            }
+        ],
+        "LocationID": 374,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Gray Wolf",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3650 && Defense 4 && (DungeonState 10 2 || DungeonState 11 2)"
+            }
+        ],
+        "LocationID": 375,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Alfred",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3650 && Defense 4 && (DungeonState 10 2 || DungeonState 11 2)"
+            }
+        ],
+        "LocationID": 376,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Black Spider",
+        "Region": [
+            "World Labyrinth - 2nd Floor"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 70 && Power 3650 && Defense 4 && (DungeonState 10 2 || DungeonState 11 2)"
+            }
+        ],
+        "LocationID": 377,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -2574,6 +4464,21 @@
             }
         ],
         "LocationID": 331,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Healing Dogoo",
+        "Region": [
+            "Darkness 60"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 20 && Power 450 && Defense 1 && DungeonState 2 2"
+            }
+        ],
+        "LocationID": 332,
         "Type": "Enemy",
         "DLC": 0
     },
@@ -2772,6 +4677,96 @@
             }
         ],
         "LocationID": 397,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Auto Surveillance",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 850 && Defense 2 && (DungeonState 15 2 || DungeonState 16 2)"
+            }
+        ],
+        "LocationID": 400,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Rebirth Hand",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 850 && Defense 2 && (DungeonState 15 2 || DungeonState 16 2)"
+            }
+        ],
+        "LocationID": 403,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Wild Dog",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 850 && Defense 2 && (DungeonState 15 2 || DungeonState 16 2)"
+            }
+        ],
+        "LocationID": 401,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Viral Wild Dog",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 30 && Power 850 && Defense 2 && (DungeonState 15 2 || DungeonState 16 2)"
+            }
+        ],
+        "LocationID": 402,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough Canopus",
+        "Region": [
+            "Severed Dimension"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 1650 && Defense 3 && DungeonState 15 2"
+            }
+        ],
+        "LocationID": 398,
+        "Type": "Enemy",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Enemy - Tough Roc",
+        "Region": [
+            "Severed Dimension Depths"
+        ],
+        "Requirement": [
+            {
+                "Method": "Level 50 && Power 1850 && Defense 3 && (DungeonState 15 2 || DungeonState 16 2)"
+            }
+        ],
+        "LocationID": 399,
         "Type": "Enemy",
         "DLC": 0
     }

@@ -1,8 +1,10 @@
 [
     {
         "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gatherspot 1 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 1 in Arfoire's Factory ItemID:724",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -10,8 +12,10 @@
     },
     {
         "Item": "FARM_CREST_STONE",
-        "LocationName": "Farm Gatherspot 1 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 1 in Arfoire's Factory ItemID:721",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -19,8 +23,10 @@
     },
     {
         "Item": "FARM_CHARGE",
-        "LocationName": "Farm Gatherspot 1 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 1 in Arfoire's Factory ItemID:4204",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -28,8 +34,10 @@
     },
     {
         "Item": "FARM_DENSE_EARTH_STONE",
-        "LocationName": "Farm Gatherspot 2 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 2 in Arfoire's Factory ItemID:720",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -37,8 +45,10 @@
     },
     {
         "Item": "FARM_CREST_STONE",
-        "LocationName": "Farm Gatherspot 2 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 2 in Arfoire's Factory ItemID:721",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -46,8 +56,10 @@
     },
     {
         "Item": "FARM_SPECIAL_GAUGES",
-        "LocationName": "Farm Gatherspot 2 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 2 in Arfoire's Factory ItemID:4224",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -55,8 +67,10 @@
     },
     {
         "Item": "FARM_DENSE_EARTH_STONE",
-        "LocationName": "Farm Gatherspot 3 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 3 in Arfoire's Factory ItemID:720",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -64,8 +78,10 @@
     },
     {
         "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gatherspot 3 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 3 in Arfoire's Factory ItemID:724",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -73,8 +89,10 @@
     },
     {
         "Item": "FARM_MIN_MAX",
-        "LocationName": "Farm Gatherspot 3 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 3 in Arfoire's Factory ItemID:4275",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -82,8 +100,10 @@
     },
     {
         "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gatherspot 4 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 4 in Arfoire's Factory ItemID:724",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -91,8 +111,10 @@
     },
     {
         "Item": "FARM_DENSE_EARTH_STONE",
-        "LocationName": "Farm Gatherspot 4 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 4 in Arfoire's Factory ItemID:720",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -100,8 +122,10 @@
     },
     {
         "Item": "FARM_INFRARED_COMM",
-        "LocationName": "Farm Gatherspot 4 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 4 in Arfoire's Factory ItemID:4151",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -109,8 +133,10 @@
     },
     {
         "Item": "FARM_CREST_STONE",
-        "LocationName": "Farm Gatherspot 5 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 5 in Arfoire's Factory ItemID:721",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -118,8 +144,10 @@
     },
     {
         "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gatherspot 5 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 5 in Arfoire's Factory ItemID:724",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -127,8 +155,10 @@
     },
     {
         "Item": "FARM_ACTION_RPG",
-        "LocationName": "Farm Gatherspot 5 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "Farm Gatherspot 5 in Arfoire's Factory ItemID:4108",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -136,8 +166,10 @@
     },
     {
         "Item": "FARM_MAONI_BASE",
-        "LocationName": "Farm Gather 1 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "[Change Items] Farm Gather 1 in Arfoire's Factory ItemID:730",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 21 3"
@@ -149,8 +181,10 @@
     },
     {
         "Item": "FARM_CHARGE",
-        "LocationName": "Farm Gather 1 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "[Change Items] Farm Gather 1 in Arfoire's Factory ItemID:4204",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 21 3"
@@ -162,8 +196,10 @@
     },
     {
         "Item": "FARM_IRON_CONCRETE",
-        "LocationName": "Farm Gather 2 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "[Change Items] Farm Gather 2 in Arfoire's Factory ItemID:725",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 21 3"
@@ -175,8 +211,10 @@
     },
     {
         "Item": "FARM_SPECIAL_GAUGES",
-        "LocationName": "Farm Gather 2 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "[Change Items] Farm Gather 2 in Arfoire's Factory ItemID:4224",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 21 3"
@@ -188,8 +226,10 @@
     },
     {
         "Item": "FARM_CREST_STONE",
-        "LocationName": "Farm Gather 3 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "[Change Items] Farm Gather 3 in Arfoire's Factory ItemID:721",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 21 3"
@@ -201,8 +241,10 @@
     },
     {
         "Item": "FARM_MIN_MAX",
-        "LocationName": "Farm Gather 3 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "[Change Items] Farm Gather 3 in Arfoire's Factory ItemID:4275",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 21 3"
@@ -214,8 +256,10 @@
     },
     {
         "Item": "FARM_MAONI_BASE",
-        "LocationName": "Farm Gather 4 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "[Change Items] Farm Gather 4 in Arfoire's Factory ItemID:730",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 21 3"
@@ -227,8 +271,10 @@
     },
     {
         "Item": "FARM_INFRARED_COMM",
-        "LocationName": "Farm Gather 4 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "[Change Items] Farm Gather 4 in Arfoire's Factory ItemID:4151",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 21 3"
@@ -240,8 +286,10 @@
     },
     {
         "Item": "FARM_IRON_CONCRETE",
-        "LocationName": "Farm Gather 5 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "[Change Items] Farm Gather 5 in Arfoire's Factory ItemID:725",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 21 3"
@@ -253,206 +301,13 @@
     },
     {
         "Item": "FARM_ACTION_RPG",
-        "LocationName": "Farm Gather 5 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
+        "LocationName": "[Change Items] Farm Gather 5 in Arfoire's Factory ItemID:4108",
+        "Region": [
+            "Arfoire's Factory"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 21 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gather 1 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_CREST_STONE",
-        "LocationName": "Farm Gather 1 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_CHARGE",
-        "LocationName": "Farm Gather 1 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_DENSE_EARTH_STONE",
-        "LocationName": "Farm Gather 2 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_CREST_STONE",
-        "LocationName": "Farm Gather 2 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_SPECIAL_GAUGES",
-        "LocationName": "Farm Gather 2 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_DENSE_EARTH_STONE",
-        "LocationName": "Farm Gather 3 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gather 3 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_MIN_MAX",
-        "LocationName": "Farm Gather 3 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gather 4 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_DENSE_EARTH_STONE",
-        "LocationName": "Farm Gather 4 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_INFRARED_COMM",
-        "LocationName": "Farm Gather 4 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_CREST_STONE",
-        "LocationName": "Farm Gather 5 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gather 5 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_ACTION_RPG",
-        "LocationName": "Farm Gather 5 in Arfoire's Factory",
-        "Region": "Arfoire's Factory",
-        "Requirement": [
-            {
-                "Method": "DungeonState 21 1"
             }
         ],
         "LocationID": 0,

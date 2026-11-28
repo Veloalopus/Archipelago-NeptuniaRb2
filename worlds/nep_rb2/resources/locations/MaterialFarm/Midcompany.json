@@ -1,8 +1,10 @@
 [
     {
         "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gatherspot 1 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 1 in Midcompany ItemID:724",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -10,8 +12,10 @@
     },
     {
         "Item": "FARM_IRON_ORE",
-        "LocationName": "Farm Gatherspot 1 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 1 in Midcompany ItemID:706",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -19,8 +23,10 @@
     },
     {
         "Item": "FARM_LOW_PRICE",
-        "LocationName": "Farm Gatherspot 1 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 1 in Midcompany ItemID:4228",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -28,8 +34,10 @@
     },
     {
         "Item": "FARM_MODEL_4_BASE",
-        "LocationName": "Farm Gatherspot 2 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 2 in Midcompany ItemID:729",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -37,8 +45,10 @@
     },
     {
         "Item": "FARM_DENSE_EARTH_STONE",
-        "LocationName": "Farm Gatherspot 2 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 2 in Midcompany ItemID:720",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -46,8 +56,10 @@
     },
     {
         "Item": "FARM_BIG_ONLINE",
-        "LocationName": "Farm Gatherspot 2 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 2 in Midcompany ItemID:4233",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -55,8 +67,10 @@
     },
     {
         "Item": "FARM_DENSE_EARTH_STONE",
-        "LocationName": "Farm Gatherspot 3 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 3 in Midcompany ItemID:720",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -64,8 +78,10 @@
     },
     {
         "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gatherspot 3 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 3 in Midcompany ItemID:724",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -73,8 +89,10 @@
     },
     {
         "Item": "FARM_PREORDER_CAMPAIGN",
-        "LocationName": "Farm Gatherspot 3 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 3 in Midcompany ItemID:4258",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -82,8 +100,10 @@
     },
     {
         "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gatherspot 4 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 4 in Midcompany ItemID:724",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -91,8 +111,10 @@
     },
     {
         "Item": "FARM_MODEL_4_BASE",
-        "LocationName": "Farm Gatherspot 4 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 4 in Midcompany ItemID:729",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -100,8 +122,10 @@
     },
     {
         "Item": "FARM_ORTHODOX",
-        "LocationName": "Farm Gatherspot 4 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "Farm Gatherspot 4 in Midcompany ItemID:4278",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -109,8 +133,10 @@
     },
     {
         "Item": "FARM_ORANGE_JELLY",
-        "LocationName": "Farm Gather 1 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Change Items] Farm Gather 1 in Midcompany ItemID:802",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 6 3"
@@ -122,8 +148,10 @@
     },
     {
         "Item": "FARM_LOW_PRICE",
-        "LocationName": "Farm Gather 1 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Change Items] Farm Gather 1 in Midcompany ItemID:4228",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 6 3"
@@ -135,8 +163,10 @@
     },
     {
         "Item": "FARM_IRON_ORE",
-        "LocationName": "Farm Gather 2 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Change Items] Farm Gather 2 in Midcompany ItemID:706",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 6 3"
@@ -148,8 +178,10 @@
     },
     {
         "Item": "FARM_BIG_ONLINE",
-        "LocationName": "Farm Gather 2 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Change Items] Farm Gather 2 in Midcompany ItemID:4233",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 6 3"
@@ -161,8 +193,10 @@
     },
     {
         "Item": "FARM_BLOCK_NOSE",
-        "LocationName": "Farm Gather 3 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Change Items] Farm Gather 3 in Midcompany ItemID:822",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 6 3"
@@ -174,8 +208,10 @@
     },
     {
         "Item": "FARM_PREORDER_CAMPAIGN",
-        "LocationName": "Farm Gather 3 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Change Items] Farm Gather 3 in Midcompany ItemID:4258",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 6 3"
@@ -187,8 +223,10 @@
     },
     {
         "Item": "FARM_ILLEGAL_MEMORY",
-        "LocationName": "Farm Gather 4 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Change Items] Farm Gather 4 in Midcompany ItemID:910",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 6 3"
@@ -200,8 +238,10 @@
     },
     {
         "Item": "FARM_ORTHODOX",
-        "LocationName": "Farm Gather 4 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Change Items] Farm Gather 4 in Midcompany ItemID:4278",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 6 3"
@@ -213,11 +253,13 @@
     },
     {
         "Item": "FARM_NATURE",
-        "LocationName": "Farm Gather 1 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in Midcompany ItemID:4280",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 6 1"
+                "Method": "DungeonState 6 2"
             }
         ],
         "LocationID": 0,
@@ -226,11 +268,13 @@
     },
     {
         "Item": "FARM_BOXBIRD_WING",
-        "LocationName": "Farm Gather 1 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in Midcompany ItemID:882",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 6 1"
+                "Method": "DungeonState 6 2"
             }
         ],
         "LocationID": 0,
@@ -239,11 +283,13 @@
     },
     {
         "Item": "FARM_SLOT",
-        "LocationName": "Farm Gather 2 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Midcompany ItemID:4223",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 6 1"
+                "Method": "DungeonState 6 2"
             }
         ],
         "LocationID": 0,
@@ -252,11 +298,13 @@
     },
     {
         "Item": "FARM_PHANTOM_WING",
-        "LocationName": "Farm Gather 2 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Midcompany ItemID:950",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 6 1"
+                "Method": "DungeonState 6 2"
             }
         ],
         "LocationID": 0,
@@ -265,11 +313,13 @@
     },
     {
         "Item": "FARM_ANIME",
-        "LocationName": "Farm Gather 3 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Midcompany ItemID:4185",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 6 1"
+                "Method": "DungeonState 6 2"
             }
         ],
         "LocationID": 0,
@@ -278,11 +328,13 @@
     },
     {
         "Item": "FARM_QUIZ",
-        "LocationName": "Farm Gather 4 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Midcompany ItemID:4128",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 6 1"
+                "Method": "DungeonState 6 2"
             }
         ],
         "LocationID": 0,
@@ -291,11 +343,13 @@
     },
     {
         "Item": "FARM_ILLEGAL_ROM",
-        "LocationName": "Farm Gather 4 in Midcompany",
-        "Region": "Midcompany",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Midcompany ItemID:912",
+        "Region": [
+            "Midcompany"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 6 1"
+                "Method": "DungeonState 6 2"
             }
         ],
         "LocationID": 0,

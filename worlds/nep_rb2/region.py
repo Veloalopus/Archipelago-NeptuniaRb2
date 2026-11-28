@@ -21,6 +21,9 @@ def loadResources():
     locations = []
     for file in locationsFiles.glob("*.json"):
         locations += json.loads(file.read_text())
+    locationsFiles = locationsFiles / "MaterialFarm"
+    for file in locationsFiles.glob("*.json"):
+        locations += json.loads(file.read_text())
     for loc in locations:
         match loc["Type"]:
             case "LocationID":
@@ -38,7 +41,7 @@ def loadResources():
             DungeonIdDict[region["DungeonID"]] = region
     return locations
 
-loadResources()
+loadLocations = loadResources()
 
 class Nep2RegionDeft:
     """
@@ -82,6 +85,9 @@ class Nep2RegionDeft:
 
             if location["DLC"] != 0:
                 continue
+            if len(location["Region"]) == 0:
+                continue
+            
             id = location["LocationID"]
             if id == 0:
                 id = None
@@ -89,7 +95,7 @@ class Nep2RegionDeft:
                 id = AddIdOffest(id,location["Type"])
                 
             location_name = location["LocationName"]
-            if len(location["Region"]) == 1:
+            if len(location["Region"]) == 1 and location["Type"] != "Enemy":
                 region_name = location["Region"][0]
             else:
                 region_name = location["LocationName"]
@@ -115,7 +121,12 @@ class Nep2RegionDeft:
             set_rule(ap_location,ap_rule)
             if id == None:
                 ap_location.place_locked_item(NepRb2Item(location["Item"],ItemClassification.progression,None,self.player))
-                
+                if "Farm" in location["LocationName"]:
+                    ap_location.show_in_spoiler = False
+                if "Change" in location["LocationName"]:
+                    ap_location.show_in_spoiler = False
+ 
+
             regions[region_name].locations.append(ap_location)
 
             #set_rule(ap_location,ap_rule)

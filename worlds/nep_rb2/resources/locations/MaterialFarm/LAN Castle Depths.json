@@ -1,8 +1,10 @@
 [
     {
         "Item": "FARM_GALE_STONE",
-        "LocationName": "Farm Gatherspot 1 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "Farm Gatherspot 1 in LAN Castle Depths ItemID:718",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -10,8 +12,10 @@
     },
     {
         "Item": "FARM_CRIMSON_STONE",
-        "LocationName": "Farm Gatherspot 1 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "Farm Gatherspot 1 in LAN Castle Depths ItemID:712",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -19,8 +23,10 @@
     },
     {
         "Item": "FARM_INDUSTRY_FIRST",
-        "LocationName": "Farm Gatherspot 1 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "Farm Gatherspot 1 in LAN Castle Depths ItemID:4250",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -28,8 +34,10 @@
     },
     {
         "Item": "FARM_ORICHALCUM",
-        "LocationName": "Farm Gatherspot 2 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "Farm Gatherspot 2 in LAN Castle Depths ItemID:710",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -37,8 +45,10 @@
     },
     {
         "Item": "FARM_REFRESH_HERB",
-        "LocationName": "Farm Gatherspot 2 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "Farm Gatherspot 2 in LAN Castle Depths ItemID:704",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -46,8 +56,10 @@
     },
     {
         "Item": "FARM_SPECIAL_CONTROLLER",
-        "LocationName": "Farm Gatherspot 2 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "Farm Gatherspot 2 in LAN Castle Depths ItemID:4188",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -55,8 +67,10 @@
     },
     {
         "Item": "FARM_GELID_STONE",
-        "LocationName": "Farm Gatherspot 3 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "Farm Gatherspot 3 in LAN Castle Depths ItemID:715",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -64,8 +78,10 @@
     },
     {
         "Item": "FARM_CREST_STONE",
-        "LocationName": "Farm Gatherspot 3 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "Farm Gatherspot 3 in LAN Castle Depths ItemID:721",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -73,8 +89,10 @@
     },
     {
         "Item": "FARM_QUIZ",
-        "LocationName": "Farm Gatherspot 3 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "Farm Gatherspot 3 in LAN Castle Depths ItemID:4128",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -82,8 +100,10 @@
     },
     {
         "Item": "FARM_WORLD_TREE_LEAF",
-        "LocationName": "Farm Gather 1 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Change Items] Farm Gather 1 in LAN Castle Depths ItemID:705",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 23 3"
@@ -95,8 +115,10 @@
     },
     {
         "Item": "FARM_INDUSTRY_FIRST",
-        "LocationName": "Farm Gather 1 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Change Items] Farm Gather 1 in LAN Castle Depths ItemID:4250",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 23 3"
@@ -108,8 +130,10 @@
     },
     {
         "Item": "FARM_ORICHALCUM",
-        "LocationName": "Farm Gather 2 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Change Items] Farm Gather 2 in LAN Castle Depths ItemID:710",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 23 3"
@@ -121,8 +145,10 @@
     },
     {
         "Item": "FARM_SPECIAL_CONTROLLER",
-        "LocationName": "Farm Gather 2 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Change Items] Farm Gather 2 in LAN Castle Depths ItemID:4188",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 23 3"
@@ -134,8 +160,10 @@
     },
     {
         "Item": "FARM_WORLD_TREE_LEAF",
-        "LocationName": "Farm Gather 3 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Change Items] Farm Gather 3 in LAN Castle Depths ItemID:705",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 23 3"
@@ -147,8 +175,10 @@
     },
     {
         "Item": "FARM_QUIZ",
-        "LocationName": "Farm Gather 3 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Change Items] Farm Gather 3 in LAN Castle Depths ItemID:4128",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 23 3"
@@ -160,11 +190,13 @@
     },
     {
         "Item": "FARM_LEARN_BY_DYING",
-        "LocationName": "Farm Gather 1 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in LAN Castle Depths ItemID:4276",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 23 1"
+                "Method": "DungeonState 23 2"
             }
         ],
         "LocationID": 0,
@@ -173,11 +205,13 @@
     },
     {
         "Item": "FARM_LOST_HOLY_CLOTH",
-        "LocationName": "Farm Gather 1 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in LAN Castle Depths ItemID:855",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 23 1"
+                "Method": "DungeonState 23 2"
             }
         ],
         "LocationID": 0,
@@ -186,11 +220,13 @@
     },
     {
         "Item": "FARM_COLOR_EDITOR",
-        "LocationName": "Farm Gather 2 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in LAN Castle Depths ItemID:4194",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 23 1"
+                "Method": "DungeonState 23 2"
             }
         ],
         "LocationID": 0,
@@ -199,11 +235,13 @@
     },
     {
         "Item": "FARM_LOST_RIBBON",
-        "LocationName": "Farm Gather 2 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in LAN Castle Depths ItemID:862",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 23 1"
+                "Method": "DungeonState 23 2"
             }
         ],
         "LocationID": 0,
@@ -212,11 +250,13 @@
     },
     {
         "Item": "FARM_SOCCER",
-        "LocationName": "Farm Gather 3 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in LAN Castle Depths ItemID:4119",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 23 1"
+                "Method": "DungeonState 23 2"
             }
         ],
         "LocationID": 0,
@@ -225,11 +265,13 @@
     },
     {
         "Item": "FARM_MITHRIL_ORE",
-        "LocationName": "Farm Gather 3 in LAN Castle Depths",
-        "Region": "LAN Castle Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in LAN Castle Depths ItemID:954",
+        "Region": [
+            "LAN Castle Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 23 1"
+                "Method": "DungeonState 23 2"
             }
         ],
         "LocationID": 0,

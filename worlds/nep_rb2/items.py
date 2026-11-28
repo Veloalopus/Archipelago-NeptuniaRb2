@@ -43,7 +43,7 @@ def loadItems():
 
     items = []
     for file in locationsFiles.glob("*.json"):
-        items += json.loads(file.read_text()) 
+        items +=json.loads(file.read_text())
 
 
 

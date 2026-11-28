@@ -66,7 +66,7 @@ def evaluate_rule(existing_rule: str, player: int, options:NepRb2Options):
             case "Tracker":
                 return lambda state: NepRB2Logic.has_ApEvent(split[1],state,player)
             case "DungeonState":
-                return lambda state: NepRB2Logic.has_dungeon_state(split[1],split[2],state,player)
+                return lambda state: NepRB2Logic.has_dungeon_state(int(split[1]),int(split[2]),state,player)
             case "Material":
                 return lambda state: NepRB2Logic.has_material(split[1],state,player)
                 

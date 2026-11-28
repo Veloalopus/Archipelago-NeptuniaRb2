@@ -1,8 +1,10 @@
 [
     {
         "Item": "FARM_COPPER_ORE",
-        "LocationName": "Farm Gatherspot 1 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 1 in Underverse Depths ItemID:707",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -10,8 +12,10 @@
     },
     {
         "Item": "FARM_MAHJONG",
-        "LocationName": "Farm Gatherspot 1 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 1 in Underverse Depths ItemID:4127",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -19,8 +23,10 @@
     },
     {
         "Item": "FARM_THERMODITE",
-        "LocationName": "Farm Gatherspot 2 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 2 in Underverse Depths ItemID:711",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -28,8 +34,10 @@
     },
     {
         "Item": "FARM_PHOTOREALISTIC",
-        "LocationName": "Farm Gatherspot 2 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 2 in Underverse Depths ItemID:4183",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -37,8 +45,10 @@
     },
     {
         "Item": "FARM_COPPER_ORE",
-        "LocationName": "Farm Gatherspot 3 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 3 in Underverse Depths ItemID:707",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -46,8 +56,10 @@
     },
     {
         "Item": "FARM_CRIMSON_STONE",
-        "LocationName": "Farm Gatherspot 3 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 3 in Underverse Depths ItemID:712",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -55,8 +67,10 @@
     },
     {
         "Item": "FARM_MUDDY",
-        "LocationName": "Farm Gatherspot 3 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 3 in Underverse Depths ItemID:4244",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -64,8 +78,10 @@
     },
     {
         "Item": "FARM_THERMODITE",
-        "LocationName": "Farm Gatherspot 4 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 4 in Underverse Depths ItemID:711",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -73,8 +89,10 @@
     },
     {
         "Item": "FARM_CRIMSON_STONE",
-        "LocationName": "Farm Gatherspot 4 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 4 in Underverse Depths ItemID:712",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -82,8 +100,10 @@
     },
     {
         "Item": "FARM_PINCH_REVIVAL",
-        "LocationName": "Farm Gatherspot 4 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 4 in Underverse Depths ItemID:4274",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -91,8 +111,10 @@
     },
     {
         "Item": "FARM_THERMODITE",
-        "LocationName": "Farm Gatherspot 5 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 5 in Underverse Depths ItemID:711",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -100,8 +122,10 @@
     },
     {
         "Item": "FARM_CRIMSON_STONE",
-        "LocationName": "Farm Gatherspot 5 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 5 in Underverse Depths ItemID:712",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -109,8 +133,10 @@
     },
     {
         "Item": "FARM_SLOT",
-        "LocationName": "Farm Gatherspot 5 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "Farm Gatherspot 5 in Underverse Depths ItemID:4223",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -118,8 +144,10 @@
     },
     {
         "Item": "FARM_CRIMSON_STONE",
-        "LocationName": "Farm Gather 1 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Change Items] Farm Gather 1 in Underverse Depths ItemID:712",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 14 3"
@@ -131,8 +159,10 @@
     },
     {
         "Item": "FARM_MAHJONG",
-        "LocationName": "Farm Gather 1 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Change Items] Farm Gather 1 in Underverse Depths ItemID:4127",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 14 3"
@@ -144,8 +174,10 @@
     },
     {
         "Item": "FARM_CRIMSON_STONE",
-        "LocationName": "Farm Gather 2 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Change Items] Farm Gather 2 in Underverse Depths ItemID:712",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 14 3"
@@ -157,8 +189,10 @@
     },
     {
         "Item": "FARM_PHOTOREALISTIC",
-        "LocationName": "Farm Gather 2 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Change Items] Farm Gather 2 in Underverse Depths ItemID:4183",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 14 3"
@@ -170,8 +204,10 @@
     },
     {
         "Item": "FARM_RED_PETAL",
-        "LocationName": "Farm Gather 3 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Change Items] Farm Gather 3 in Underverse Depths ItemID:864",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 14 3"
@@ -183,8 +219,10 @@
     },
     {
         "Item": "FARM_MUDDY",
-        "LocationName": "Farm Gather 3 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Change Items] Farm Gather 3 in Underverse Depths ItemID:4244",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 14 3"
@@ -196,8 +234,10 @@
     },
     {
         "Item": "FARM_BOMB_LIPS",
-        "LocationName": "Farm Gather 4 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Change Items] Farm Gather 4 in Underverse Depths ItemID:836",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 14 3"
@@ -209,8 +249,10 @@
     },
     {
         "Item": "FARM_PINCH_REVIVAL",
-        "LocationName": "Farm Gather 4 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Change Items] Farm Gather 4 in Underverse Depths ItemID:4274",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 14 3"
@@ -222,8 +264,10 @@
     },
     {
         "Item": "FARM_BUFF_STONE",
-        "LocationName": "Farm Gather 5 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Change Items] Farm Gather 5 in Underverse Depths ItemID:895",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 14 3"
@@ -235,8 +279,10 @@
     },
     {
         "Item": "FARM_SLOT",
-        "LocationName": "Farm Gather 5 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Change Items] Farm Gather 5 in Underverse Depths ItemID:4223",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 14 3"
@@ -248,11 +294,13 @@
     },
     {
         "Item": "FARM_THREE_D",
-        "LocationName": "Farm Gather 1 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 1 in Underverse Depths ItemID:4191",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 14 1"
+                "Method": "DungeonState 14 2"
             }
         ],
         "LocationID": 0,
@@ -261,11 +309,13 @@
     },
     {
         "Item": "FARM_INDUSTRY_FIRST",
-        "LocationName": "Farm Gather 2 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Underverse Depths ItemID:4250",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 14 1"
+                "Method": "DungeonState 14 2"
             }
         ],
         "LocationID": 0,
@@ -274,11 +324,13 @@
     },
     {
         "Item": "FARM_BLAZING_ORE",
-        "LocationName": "Farm Gather 2 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 2 in Underverse Depths ItemID:959",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 14 1"
+                "Method": "DungeonState 14 2"
             }
         ],
         "LocationID": 0,
@@ -287,11 +339,13 @@
     },
     {
         "Item": "FARM_FEMALE_ORIENTED",
-        "LocationName": "Farm Gather 3 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Underverse Depths ItemID:4242",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 14 1"
+                "Method": "DungeonState 14 2"
             }
         ],
         "LocationID": 0,
@@ -300,11 +354,13 @@
     },
     {
         "Item": "FARM_ELASTIC_THREAD",
-        "LocationName": "Farm Gather 3 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 3 in Underverse Depths ItemID:923",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 14 1"
+                "Method": "DungeonState 14 2"
             }
         ],
         "LocationID": 0,
@@ -313,11 +369,13 @@
     },
     {
         "Item": "FARM_AUTO_MAP_DUNGEON",
-        "LocationName": "Farm Gather 4 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 4 in Underverse Depths ItemID:4217",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 14 1"
+                "Method": "DungeonState 14 2"
             }
         ],
         "LocationID": 0,
@@ -326,11 +384,13 @@
     },
     {
         "Item": "FARM_ARCADE",
-        "LocationName": "Farm Gather 5 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 5 in Underverse Depths ItemID:4136",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 14 1"
+                "Method": "DungeonState 14 2"
             }
         ],
         "LocationID": 0,
@@ -339,11 +399,13 @@
     },
     {
         "Item": "FARM_NUMB_JELLY",
-        "LocationName": "Farm Gather 5 in Underverse Depths",
-        "Region": "Underverse Depths",
+        "LocationName": "[Changed Dungeon] Farm Gather 5 in Underverse Depths ItemID:809",
+        "Region": [
+            "Underverse Depths"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 14 1"
+                "Method": "DungeonState 14 2"
             }
         ],
         "LocationID": 0,

@@ -1,8 +1,10 @@
 [
     {
         "Item": "FARM_COPPER_ORE",
-        "LocationName": "Farm Gatherspot 1 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 1 in Lost Ruins ItemID:707",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -10,8 +12,10 @@
     },
     {
         "Item": "FARM_LING_BASE",
-        "LocationName": "Farm Gatherspot 1 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 1 in Lost Ruins ItemID:731",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -19,8 +23,10 @@
     },
     {
         "Item": "FARM_BULLET_HELL",
-        "LocationName": "Farm Gatherspot 1 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 1 in Lost Ruins ItemID:4115",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -28,8 +34,10 @@
     },
     {
         "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gatherspot 2 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 2 in Lost Ruins ItemID:724",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -37,8 +45,10 @@
     },
     {
         "Item": "FARM_STORM_STONE",
-        "LocationName": "Farm Gatherspot 2 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 2 in Lost Ruins ItemID:719",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -46,8 +56,10 @@
     },
     {
         "Item": "FARM_BATTLE_STRATEGY",
-        "LocationName": "Farm Gatherspot 2 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 2 in Lost Ruins ItemID:4144",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -55,8 +67,10 @@
     },
     {
         "Item": "FARM_MODEL_4_BASE",
-        "LocationName": "Farm Gatherspot 3 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 3 in Lost Ruins ItemID:729",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -64,8 +78,10 @@
     },
     {
         "Item": "FARM_GALE_STONE",
-        "LocationName": "Farm Gatherspot 3 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 3 in Lost Ruins ItemID:718",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -73,8 +89,10 @@
     },
     {
         "Item": "FARM_TEEN_MAKEOVER",
-        "LocationName": "Farm Gatherspot 3 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 3 in Lost Ruins ItemID:4174",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -82,8 +100,10 @@
     },
     {
         "Item": "FARM_COPPER_ORE",
-        "LocationName": "Farm Gatherspot 4 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 4 in Lost Ruins ItemID:707",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -91,8 +111,10 @@
     },
     {
         "Item": "FARM_MODEL_4_BASE",
-        "LocationName": "Farm Gatherspot 4 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 4 in Lost Ruins ItemID:729",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -100,8 +122,10 @@
     },
     {
         "Item": "FARM_WHOAAA",
-        "LocationName": "Farm Gatherspot 4 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 4 in Lost Ruins ItemID:4246",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -109,8 +133,10 @@
     },
     {
         "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gatherspot 5 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 5 in Lost Ruins ItemID:724",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -118,8 +144,10 @@
     },
     {
         "Item": "FARM_GALE_STONE",
-        "LocationName": "Farm Gatherspot 5 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 5 in Lost Ruins ItemID:718",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -127,8 +155,10 @@
     },
     {
         "Item": "FARM_NATURE",
-        "LocationName": "Farm Gatherspot 5 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "Farm Gatherspot 5 in Lost Ruins ItemID:4280",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [],
         "LocationID": 0,
         "Type": "Tracker",
@@ -136,154 +166,13 @@
     },
     {
         "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gather 1 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "[Change Items] Farm Gather 1 in Lost Ruins ItemID:724",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [
             {
                 "Method": "DungeonState 32 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_BULLET_HELL",
-        "LocationName": "Farm Gather 1 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_COPPER_ORE",
-        "LocationName": "Farm Gather 2 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_BATTLE_STRATEGY",
-        "LocationName": "Farm Gather 2 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_LING_BASE",
-        "LocationName": "Farm Gather 3 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_TEEN_MAKEOVER",
-        "LocationName": "Farm Gather 3 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_STORM_STONE",
-        "LocationName": "Farm Gather 4 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_WHOAAA",
-        "LocationName": "Farm Gather 4 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_LING_BASE",
-        "LocationName": "Farm Gather 5 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_NATURE",
-        "LocationName": "Farm Gather 5 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 3"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_COPPER_ORE",
-        "LocationName": "Farm Gather 1 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_LING_BASE",
-        "LocationName": "Farm Gather 1 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 1"
             }
         ],
         "LocationID": 0,
@@ -292,89 +181,13 @@
     },
     {
         "Item": "FARM_BULLET_HELL",
-        "LocationName": "Farm Gather 1 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 1"
-            }
+        "LocationName": "[Change Items] Farm Gather 1 in Lost Ruins ItemID:4115",
+        "Region": [
+            "Lost Ruins"
         ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gather 2 in Lost Ruins",
-        "Region": "Lost Ruins",
         "Requirement": [
             {
-                "Method": "DungeonState 32 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_STORM_STONE",
-        "LocationName": "Farm Gather 2 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_BATTLE_STRATEGY",
-        "LocationName": "Farm Gather 2 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_MODEL_4_BASE",
-        "LocationName": "Farm Gather 3 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_GALE_STONE",
-        "LocationName": "Farm Gather 3 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 1"
-            }
-        ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_TEEN_MAKEOVER",
-        "LocationName": "Farm Gather 3 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 1"
+                "Method": "DungeonState 32 3"
             }
         ],
         "LocationID": 0,
@@ -383,11 +196,13 @@
     },
     {
         "Item": "FARM_COPPER_ORE",
-        "LocationName": "Farm Gather 4 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "[Change Items] Farm Gather 2 in Lost Ruins ItemID:707",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 32 1"
+                "Method": "DungeonState 32 3"
             }
         ],
         "LocationID": 0,
@@ -395,12 +210,59 @@
         "DLC": 0
     },
     {
-        "Item": "FARM_MODEL_4_BASE",
-        "LocationName": "Farm Gather 4 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "Item": "FARM_BATTLE_STRATEGY",
+        "LocationName": "[Change Items] Farm Gather 2 in Lost Ruins ItemID:4144",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 32 1"
+                "Method": "DungeonState 32 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_LING_BASE",
+        "LocationName": "[Change Items] Farm Gather 3 in Lost Ruins ItemID:731",
+        "Region": [
+            "Lost Ruins"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 32 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_TEEN_MAKEOVER",
+        "LocationName": "[Change Items] Farm Gather 3 in Lost Ruins ItemID:4174",
+        "Region": [
+            "Lost Ruins"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 32 3"
+            }
+        ],
+        "LocationID": 0,
+        "Type": "Tracker",
+        "DLC": 0
+    },
+    {
+        "Item": "FARM_STORM_STONE",
+        "LocationName": "[Change Items] Farm Gather 4 in Lost Ruins ItemID:719",
+        "Region": [
+            "Lost Ruins"
+        ],
+        "Requirement": [
+            {
+                "Method": "DungeonState 32 3"
             }
         ],
         "LocationID": 0,
@@ -409,11 +271,13 @@
     },
     {
         "Item": "FARM_WHOAAA",
-        "LocationName": "Farm Gather 4 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "[Change Items] Farm Gather 4 in Lost Ruins ItemID:4246",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 32 1"
+                "Method": "DungeonState 32 3"
             }
         ],
         "LocationID": 0,
@@ -421,25 +285,14 @@
         "DLC": 0
     },
     {
-        "Item": "FARM_PIECE_OF_CONCRETE",
-        "LocationName": "Farm Gather 5 in Lost Ruins",
-        "Region": "Lost Ruins",
-        "Requirement": [
-            {
-                "Method": "DungeonState 32 1"
-            }
+        "Item": "FARM_LING_BASE",
+        "LocationName": "[Change Items] Farm Gather 5 in Lost Ruins ItemID:731",
+        "Region": [
+            "Lost Ruins"
         ],
-        "LocationID": 0,
-        "Type": "Tracker",
-        "DLC": 0
-    },
-    {
-        "Item": "FARM_GALE_STONE",
-        "LocationName": "Farm Gather 5 in Lost Ruins",
-        "Region": "Lost Ruins",
         "Requirement": [
             {
-                "Method": "DungeonState 32 1"
+                "Method": "DungeonState 32 3"
             }
         ],
         "LocationID": 0,
@@ -448,11 +301,13 @@
     },
     {
         "Item": "FARM_NATURE",
-        "LocationName": "Farm Gather 5 in Lost Ruins",
-        "Region": "Lost Ruins",
+        "LocationName": "[Change Items] Farm Gather 5 in Lost Ruins ItemID:4280",
+        "Region": [
+            "Lost Ruins"
+        ],
         "Requirement": [
             {
-                "Method": "DungeonState 32 1"
+                "Method": "DungeonState 32 3"
             }
         ],
         "LocationID": 0,
