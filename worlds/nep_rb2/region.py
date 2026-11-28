@@ -83,6 +83,13 @@ class Nep2RegionDeft:
         regions = self.multiworld.regions.region_cache[self.player]
         for location in self.locations:
 
+            ## disable Checks by option
+            if self.options.disable_viral and "Viral" in location["LocationName"]:
+                continue
+            if not self.options.random_quest and location["Type"] == "Quest":
+                continue
+
+
             if location["DLC"] != 0:
                 continue
             if len(location["Region"]) == 0:
@@ -100,7 +107,8 @@ class Nep2RegionDeft:
                 region_name = location["LocationName"]
                 self.multiworld.regions.append(Region(region_name, self.player, self.multiworld))
                 for multiRegion in location["Region"]:
-                    regions[multiRegion].add_exits([region_name])
+                    if multiRegion in regions:
+                        regions[multiRegion].add_exits([region_name])
 
             rule = ""
             for partial_rule in location["Requirement"]:
