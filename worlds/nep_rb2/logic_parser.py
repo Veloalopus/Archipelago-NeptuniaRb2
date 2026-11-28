@@ -62,7 +62,7 @@ def evaluate_rule(existing_rule: str, player: int, options:NepRb2Options):
             case "Dungeon":
                 return lambda state: NepRB2Logic.dungeon_unlocked(split[1],state,player)
             case "Enemy":
-                return lambda state: NepRB2Logic.can_reach_enemy(literal.split(" ",1)[1],state,player)
+                return lambda state: NepRB2Logic.can_reach_enemy(int(split[1]),state,player)
             case "Tracker":
                 return lambda state: NepRB2Logic.has_ApEvent(split[1],state,player)
             case "DungeonState":
