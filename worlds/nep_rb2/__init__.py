@@ -68,7 +68,7 @@ class NepRb2World(World):
             self.starting_character = self.random.choice(list(ApNamesToRule["Character"].keys()))
         else:
             self.starting_character = "Character - Nepgear"
-        self.item_quantities[self.starting_character] = -1
+        del self.item_quantities[self.starting_character]
         self.multiworld.push_precollected(self.create_item(self.starting_character))
         self.multiworld.push_precollected(self.create_item("Dungeon - Virtua Forest"))
 
@@ -78,7 +78,12 @@ class NepRb2World(World):
             item_pool += [self.create_item(item) for _ in range(0, quantity)]
 
         while numbersOfItemsInTheGame > len(item_pool):
-            item_pool.append(self.create_item("Herb"))
+            chosen = self.random.choice(list(self.item_quantities.items()))
+            if item_table[chosen[0]].max_quantity <= chosen[1]:
+                del self.item_quantities[chosen[0]]
+                continue
+            self.item_quantities[chosen[0]] += 1
+            item_pool.append(self.create_item(chosen[0]))
 
         self.multiworld.itempool += item_pool
 
