@@ -1,17 +1,1681 @@
 [
-        {
+    {
         "Item": "",
-        "LocationName": "Template Quest",
+        "LocationName": "[Hunt] Defeating Dogoos",
         "Region": [
             "Quest"
         ],
         "Requirement": [
             {
-                "Method":"",
-                "Difficulty":0
+                "Method": "Enemy 101"
             }
         ],
         "LocationID": 1,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Seeking Nep Bull",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "False"
+            }
+        ],
+        "LocationID": 2,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Idling My Start",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material DOT_ANTENNA"
+            }
+        ],
+        "LocationID": 3,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Training Regimen",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material HERB"
+            }
+        ],
+        "LocationID": 4,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "I'll Never Stop!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material YELLOW_PETAL && Material ROCK"
+            }
+        ],
+        "LocationID": 5,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "[Hunt] Super Strategy - Spa Lord",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 106"
+            }
+        ],
+        "LocationID": 6,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "For Her Sake",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 111"
+            }
+        ],
+        "LocationID": 7,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Emergency Hunting Request",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 104"
+            }
+        ],
+        "LocationID": 8,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Request From Histy",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 108 && Enemy 109"
+            }
+        ],
+        "LocationID": 9,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Protect Neptune",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 110"
+            }
+        ],
+        "LocationID": 10,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Avenge My Cousin!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 116"
+            }
+        ],
+        "LocationID": 11,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "For Me, Please?",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 293"
+            }
+        ],
+        "LocationID": 12,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Blub, Bub",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 306"
+            }
+        ],
+        "LocationID": 13,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Schoolgirl Battlers",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 312"
+            }
+        ],
+        "LocationID": 14,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Jutsu Tools",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material OLD_DRAGON_ORB"
+            }
+        ],
+        "LocationID": 15,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Merry Messy Memorial",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 113"
+            }
+        ],
+        "LocationID": 16,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Three Kingdoms Lover",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material SPIDER_WEB"
+            }
+        ],
+        "LocationID": 17,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Assailants",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 114"
+            }
+        ],
+        "LocationID": 18,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Anannymouse Conspiracy",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 117"
+            }
+        ],
+        "LocationID": 19,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Please, Nya",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material CARDBOARD"
+            }
+        ],
+        "LocationID": 20,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Bustification Project",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material SEASHELL && Material HEALING_HERB"
+            }
+        ],
+        "LocationID": 21,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "CPU Candidate Bust Project",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material FISH_SKELETON"
+            }
+        ],
+        "LocationID": 22,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Gamindustri Invasion!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material SMALL_CONDUCTOR && Material BOMB_FUSE"
+            }
+        ],
+        "LocationID": 23,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Anannymouse Hideout",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 125 && Enemy 132"
+            }
+        ],
+        "LocationID": 24,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Outburst",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 129 && Enemy 130"
+            }
+        ],
+        "LocationID": 25,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "About Spoilers",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material BLUE_PETAL"
+            }
+        ],
+        "LocationID": 26,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Scrubbing Vestiges",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 118"
+            }
+        ],
+        "LocationID": 27,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Kuthru Love Stalker",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 138 && Enemy 139"
+            }
+        ],
+        "LocationID": 28,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Inappropriate, Perhaps",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 144"
+            }
+        ],
+        "LocationID": 29,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Lowee Basilicom Request",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 146"
+            }
+        ],
+        "LocationID": 30,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Eating Alone",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 143"
+            }
+        ],
+        "LocationID": 31,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Big Boobs, As Wished",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material MOTTLED_ANTENNA"
+            }
+        ],
+        "LocationID": 32,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Lost Pon-Pon",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material POLYHEDRON"
+            }
+        ],
+        "LocationID": 33,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "DSTT Destruction Derby",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 152"
+            }
+        ],
+        "LocationID": 34,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Invaders From Space",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 153"
+            }
+        ],
+        "LocationID": 35,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "The Day Lowee Stood Still",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 154"
+            }
+        ],
+        "LocationID": 36,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Gal Can",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 155"
+            }
+        ],
+        "LocationID": 37,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "[Hunt] No More Summer Breaks!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 161 && Enemy 159"
+            }
+        ],
+        "LocationID": 38,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "[Find] Plum-mets A-Poppin'",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material PLUM_MET_PIECE"
+            }
+        ],
+        "LocationID": 39,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "[Find] Bespectacled Wishes",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material STELLAR_FRAMES"
+            }
+        ],
+        "LocationID": 40,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "White Cat Lion",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material SUNFLOWERY_SEED && Material PUMPKIN_LANTERN"
+            }
+        ],
+        "LocationID": 41,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "The Forbidden Beat-Up",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 164"
+            }
+        ],
+        "LocationID": 42,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Leanbox SMD",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 173"
+            }
+        ],
+        "LocationID": 43,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Attack of the Ex!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 174 && Enemy 175"
+            }
+        ],
+        "LocationID": 44,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "On Leanbox Women's Busts",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material PLUMINDIGO_PIECE"
+            }
+        ],
+        "LocationID": 45,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "In Vert We Trust",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 180"
+            }
+        ],
+        "LocationID": 46,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Ahh! My Dearest Vert!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 179 && Enemy 182"
+            }
+        ],
+        "LocationID": 47,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "God Eaters",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 140"
+            }
+        ],
+        "LocationID": 48,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Magical Glacier Wolf",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 147"
+            }
+        ],
+        "LocationID": 49,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Slay the Dragon",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 169"
+            }
+        ],
+        "LocationID": 50,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Fiery Mane",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 176"
+            }
+        ],
+        "LocationID": 51,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Seeking Big Business",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 133"
+            }
+        ],
+        "LocationID": 52,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "A New Challenger!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 157"
+            }
+        ],
+        "LocationID": 53,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Noisy Band",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 183 && Enemy 184 && Enemy 185"
+            }
+        ],
+        "LocationID": 54,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Initial [Y] Occupation",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 187"
+            }
+        ],
+        "LocationID": 55,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Hyahaha! New Frontier!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material HOODLUM_MASK"
+            }
+        ],
+        "LocationID": 56,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "No Forgiveness",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 194"
+            }
+        ],
+        "LocationID": 57,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Reap the Grassy Field",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 196"
+            }
+        ],
+        "LocationID": 58,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "One Day, One Stipulation",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material SOCCER_BALL"
+            }
+        ],
+        "LocationID": 59,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Happy Nue",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 198"
+            }
+        ],
+        "LocationID": 60,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Danger! Fourlympics",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 202 && Enemy 210"
+            }
+        ],
+        "LocationID": 61,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Let Us Cling To Get Her!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 204 && Enemy 212"
+            }
+        ],
+        "LocationID": 62,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Doggie Bag",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 213"
+            }
+        ],
+        "LocationID": 63,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Toshiaki's Request",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 214"
+            }
+        ],
+        "LocationID": 64,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Members Wanted",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 216"
+            }
+        ],
+        "LocationID": 65,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Masayuki's Dungeon",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 220"
+            }
+        ],
+        "LocationID": 66,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Anti-Social Roar",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 188"
+            }
+        ],
+        "LocationID": 67,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Ruler of Dreams",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 207"
+            }
+        ],
+        "LocationID": 68,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Overprotective?",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material WOOD_SHELL"
+            }
+        ],
+        "LocationID": 69,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Lastation Crows",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material RAINBOW_WING"
+            }
+        ],
+        "LocationID": 70,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Smoke Signals of Retaliation",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 218 && Enemy 219"
+            }
+        ],
+        "LocationID": 71,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Elephant Man Becomes a Star",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material CALICO_WHISKER"
+            }
+        ],
+        "LocationID": 72,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Filth Disinfectant",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 225"
+            }
+        ],
+        "LocationID": 73,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Harakiri Banzai!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 226"
+            }
+        ],
+        "LocationID": 74,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Sunflower Boy",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 227"
+            }
+        ],
+        "LocationID": 75,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Narumidrop",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 236"
+            }
+        ],
+        "LocationID": 76,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Beyond the Red Door",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 234 && Enemy 235"
+            }
+        ],
+        "LocationID": 77,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Teacher's Melancholy",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material METAL_JELLY"
+            }
+        ],
+        "LocationID": 78,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Godly Materials Needed!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material WHIRLING_TAIL"
+            }
+        ],
+        "LocationID": 79,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Troublesome Company",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material BLUE_SEED"
+            }
+        ],
+        "LocationID": 80,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Help the Guild",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 243"
+            }
+        ],
+        "LocationID": 81,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Urgent Quest",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 248"
+            }
+        ],
+        "LocationID": 82,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Performance Test!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 231"
+            }
+        ],
+        "LocationID": 83,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Stolen Crown",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material BIRDS_SILVER_CROWN"
+            }
+        ],
+        "LocationID": 84,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Spot of the Cow",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material S_PLUM_MET_PIECE"
+            }
+        ],
+        "LocationID": 85,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "For Love of the Tome",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 246"
+            }
+        ],
+        "LocationID": 86,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Steeeeee-rike!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material SMALL_WHALE_BALL"
+            }
+        ],
+        "LocationID": 87,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Nep Fanatic Segregation",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 252 && Enemy 253"
+            }
+        ],
+        "LocationID": 88,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Working at the Basilicom",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 251"
+            }
+        ],
+        "LocationID": 89,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Lord of Fleas",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 256"
+            }
+        ],
+        "LocationID": 90,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Inafunasshi!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 259"
+            }
+        ],
+        "LocationID": 91,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Looking for Eggs",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material NEWLY_LAID_EGG"
+            }
+        ],
+        "LocationID": 92,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Moving, Nya",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 263"
+            }
+        ],
+        "LocationID": 93,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "3D Love Phenomenon",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material RED_BLOCK"
+            }
+        ],
+        "LocationID": 94,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Last Herb Tale",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material PLOM_MET_PIECE"
+            }
+        ],
+        "LocationID": 95,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Shadow Girl Rides a Cloud",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 269"
+            }
+        ],
+        "LocationID": 96,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "HELLCAT Sets Out",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 272"
+            }
+        ],
+        "LocationID": 97,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Boy's Bathroom Game",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material PLAM_MET_PIECE"
+            }
+        ],
+        "LocationID": 98,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Project Blanc",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material STALKING_STALK"
+            }
+        ],
+        "LocationID": 99,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Tale of the Magic Wolf",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 260"
+            }
+        ],
+        "LocationID": 100,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Hmhm",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 266"
+            }
+        ],
+        "LocationID": 101,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Removal of Contact Restrictions",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 273"
+            }
+        ],
+        "LocationID": 102,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Annoying!",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material SLIPPERY_WING"
+            }
+        ],
+        "LocationID": 103,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Best Salaryman Ever",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material MAGICAL_CONTRACT"
+            }
+        ],
+        "LocationID": 104,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Star Gazer",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material FIRM_BLOCK_NOSE"
+            }
+        ],
+        "LocationID": 105,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "On the Bench",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material TEPPACHI"
+            }
+        ],
+        "LocationID": 106,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Land of Origin",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material WORLD_TREE_LEAF && WATERMELON_SKIN"
+            }
+        ],
+        "LocationID": 107,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Brainy Fishman",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 281"
+            }
+        ],
+        "LocationID": 108,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Talk of the Century",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material SPACE_ANTENNA"
+            }
+        ],
+        "LocationID": 109,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "Planeptune Restoration",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material MAGIC_STONE && ORICHALCUM && GOLD_ORE"
+            }
+        ],
+        "LocationID": 110,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "All Eyes on Her",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Material CARROTEER_LEAF"
+            }
+        ],
+        "LocationID": 111,
+        "Type": "Quest",
+        "DLC": 0
+    },
+    {
+        "Item": "",
+        "LocationName": "A Beautiful Legend's Origin",
+        "Region": [
+            "Quest"
+        ],
+        "Requirement": [
+            {
+                "Method": "Enemy 288"
+            }
+        ],
+        "LocationID": 112,
         "Type": "Quest",
         "DLC": 0
     }
