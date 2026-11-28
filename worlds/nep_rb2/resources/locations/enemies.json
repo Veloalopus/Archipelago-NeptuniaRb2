@@ -112,7 +112,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2600 && Defense 3 && DungeonState 21 1"
+                "Method": "Level 50 && Power 2600 && Defense 4 && DungeonState 21 1"
             }
         ],
         "LocationID": 230,
@@ -127,7 +127,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2600 && Defense 3 && DungeonState 21 1"
+                "Method": "Level 50 && Power 2600 && Defense 4 && DungeonState 21 1"
             }
         ],
         "LocationID": 231,
@@ -142,7 +142,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 210,
@@ -157,7 +157,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 211,
@@ -172,7 +172,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 212,
@@ -187,7 +187,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 213,
@@ -202,7 +202,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 214,
@@ -217,7 +217,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 215,
@@ -249,7 +249,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 850 && Defense 2"
+                "Method": "Level 30 && Power 850 && Defense 3"
             }
         ],
         "LocationID": 202,
@@ -264,7 +264,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 850 && Defense 2"
+                "Method": "Level 30 && Power 850 && Defense 3"
             }
         ],
         "LocationID": 203,
@@ -279,7 +279,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 850 && Defense 2"
+                "Method": "Level 30 && Power 850 && Defense 3"
             }
         ],
         "LocationID": 204,
@@ -294,7 +294,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 850 && Defense 2"
+                "Method": "Level 30 && Power 850 && Defense 3"
             }
         ],
         "LocationID": 205,
@@ -309,7 +309,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 850 && Defense 2"
+                "Method": "Level 30 && Power 850 && Defense 3"
             }
         ],
         "LocationID": 206,
@@ -325,7 +325,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2750 && Defense 3 && (DungeonState 18 1 || DungeonState 19 1)"
+                "Method": "Level 50 && Power 2750 && Defense 4 && (DungeonState 18 1 || DungeonState 19 1)"
             }
         ],
         "LocationID": 208,
@@ -341,7 +341,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2750 && Defense 3 && (DungeonState 18 1 || DungeonState 19 1)"
+                "Method": "Level 50 && Power 2750 && Defense 4 && (DungeonState 18 1 || DungeonState 19 1)"
             }
         ],
         "LocationID": 209,
@@ -356,7 +356,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 107,
@@ -371,7 +371,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 108,
@@ -386,7 +386,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 109,
@@ -401,7 +401,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 110,
@@ -417,7 +417,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 125,
@@ -433,7 +433,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 118,
@@ -448,7 +448,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 126,
@@ -509,7 +509,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 3"
+                "Method": "Level 30 && Power 1350 && Defense 2"
             }
         ],
         "LocationID": 216,
@@ -524,7 +524,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 3"
+                "Method": "Level 30 && Power 1350 && Defense 2"
             }
         ],
         "LocationID": 217,
@@ -539,7 +539,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 3"
+                "Method": "Level 30 && Power 1350 && Defense 2"
             }
         ],
         "LocationID": 218,
@@ -554,7 +554,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 3"
+                "Method": "Level 30 && Power 1350 && Defense 2"
             }
         ],
         "LocationID": 219,
@@ -569,7 +569,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 3"
+                "Method": "Level 30 && Power 1350 && Defense 2"
             }
         ],
         "LocationID": 220,
@@ -584,7 +584,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 20 1"
+                "Method": "Level 50 && Power 2350 && Defense 4 && DungeonState 20 1"
             }
         ],
         "LocationID": 221,
@@ -599,7 +599,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 20 1"
+                "Method": "Level 50 && Power 2350 && Defense 4 && DungeonState 20 1"
             }
         ],
         "LocationID": 222,
@@ -809,7 +809,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 1550 && Defense 2 && DungeonState 12 1"
+                "Method": "Level 30 && Power 1550 && Defense 3 && DungeonState 12 1"
             }
         ],
         "LocationID": 170,
@@ -824,7 +824,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 1550 && Defense 2 && DungeonState 12 1"
+                "Method": "Level 30 && Power 1550 && Defense 3 && DungeonState 12 1"
             }
         ],
         "LocationID": 171,
@@ -885,7 +885,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 60 && Power 2750 && Defense 4"
+                "Method": "Level 60 && Power 2750 && Defense 5"
             }
         ],
         "LocationID": 248,
@@ -900,7 +900,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 3050 && Defense 4 && DungeonState 24 1"
+                "Method": "Level 70 && Power 3050 && Defense 5 && DungeonState 24 1"
             }
         ],
         "LocationID": 249,
@@ -915,7 +915,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 3050 && Defense 4 && DungeonState 24 1"
+                "Method": "Level 70 && Power 3050 && Defense 5 && DungeonState 24 1"
             }
         ],
         "LocationID": 250,
@@ -1230,7 +1230,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 750 && Defense 2"
+                "Method": "Level 30 && Power 750 && Defense 3"
             }
         ],
         "LocationID": 195,
@@ -1245,7 +1245,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 750 && Defense 2"
+                "Method": "Level 30 && Power 750 && Defense 3"
             }
         ],
         "LocationID": 196,
@@ -1260,7 +1260,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 750 && Defense 2"
+                "Method": "Level 30 && Power 750 && Defense 3"
             }
         ],
         "LocationID": 197,
@@ -1275,7 +1275,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 750 && Defense 2"
+                "Method": "Level 30 && Power 750 && Defense 3"
             }
         ],
         "LocationID": 198,
@@ -1290,7 +1290,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1950 && Defense 3"
+                "Method": "Level 40 && Power 1950 && Defense 4"
             }
         ],
         "LocationID": 199,
@@ -1305,7 +1305,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1950 && Defense 3 && DungeonState 17 1"
+                "Method": "Level 40 && Power 1950 && Defense 4 && DungeonState 17 1"
             }
         ],
         "LocationID": 200,
@@ -1320,7 +1320,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1950 && Defense 3 && DungeonState 17 1"
+                "Method": "Level 40 && Power 1950 && Defense 4 && DungeonState 17 1"
             }
         ],
         "LocationID": 201,
@@ -1395,7 +1395,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 80 && Power 3800 && Defense 4"
+                "Method": "Level 80 && Power 3800 && Defense 5"
             }
         ],
         "LocationID": 273,
@@ -1545,7 +1545,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 60 && Power 2450 && Defense 4 && DungeonState 25 1"
+                "Method": "Level 60 && Power 2450 && Defense 5 && DungeonState 25 1"
             }
         ],
         "LocationID": 254,
@@ -1560,7 +1560,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 60 && Power 2450 && Defense 4 && DungeonState 25 1"
+                "Method": "Level 60 && Power 2450 && Defense 5 && DungeonState 25 1"
             }
         ],
         "LocationID": 255,
@@ -1665,7 +1665,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2350 && Defense 3"
+                "Method": "Level 50 && Power 2350 && Defense 4"
             }
         ],
         "LocationID": 238,
@@ -1787,7 +1787,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 22 2"
+                "Method": "Level 70 && Power 3150 && Defense 5 && DungeonState 22 2"
             }
         ],
         "LocationID": 406,
@@ -1802,7 +1802,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 22 2"
+                "Method": "Level 70 && Power 3150 && Defense 5 && DungeonState 22 2"
             }
         ],
         "LocationID": 407,
@@ -1817,7 +1817,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 22 2"
+                "Method": "Level 70 && Power 3150 && Defense 5 && DungeonState 22 2"
             }
         ],
         "LocationID": 408,
@@ -1877,7 +1877,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 22 2"
+                "Method": "Level 70 && Power 3150 && Defense 5 && DungeonState 22 2"
             }
         ],
         "LocationID": 404,
@@ -1892,7 +1892,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 3150 && Defense 4 && DungeonState 22 2"
+                "Method": "Level 70 && Power 3150 && Defense 5 && DungeonState 22 2"
             }
         ],
         "LocationID": 405,
@@ -1907,7 +1907,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2750 && Defense 4"
+                "Method": "Level 50 && Power 2750 && Defense 5"
             }
         ],
         "LocationID": 294,
@@ -1922,7 +1922,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2750 && Defense 4"
+                "Method": "Level 50 && Power 2750 && Defense 5"
             }
         ],
         "LocationID": 295,
@@ -1937,7 +1937,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2750 && Defense 4"
+                "Method": "Level 50 && Power 2750 && Defense 5"
             }
         ],
         "LocationID": 296,
@@ -1952,7 +1952,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2750 && Defense 4"
+                "Method": "Level 50 && Power 2750 && Defense 5"
             }
         ],
         "LocationID": 297,
@@ -2074,7 +2074,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 1150 && Defense 2"
+                "Method": "Level 20 && Power 1450 && Defense 3"
             }
         ],
         "LocationID": 147,
@@ -2089,7 +2089,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 1250 && Defense 2 && DungeonState 8 2"
+                "Method": "Level 30 && Power 1250 && Defense 3 && DungeonState 8 2"
             }
         ],
         "LocationID": 356,
@@ -2104,7 +2104,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 1250 && Defense 2 && DungeonState 8 2"
+                "Method": "Level 30 && Power 1250 && Defense 3 && DungeonState 8 2"
             }
         ],
         "LocationID": 357,
@@ -2119,7 +2119,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 1250 && Defense 2 && DungeonState 8 2"
+                "Method": "Level 30 && Power 1250 && Defense 3 && DungeonState 8 2"
             }
         ],
         "LocationID": 358,
@@ -2194,7 +2194,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 60 && Power 2350 && Defense 3 && (DungeonState 8 2 || DungeonState 9 2)"
+                "Method": "Level 60 && Power 2350 && Defense 4 && (DungeonState 8 2 || DungeonState 9 2)"
             }
         ],
         "LocationID": 360,
@@ -2209,7 +2209,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 60 && Power 2350 && Defense 3 && (DungeonState 8 2 || DungeonState 9 2)"
+                "Method": "Level 60 && Power 2350 && Defense 4 && (DungeonState 8 2 || DungeonState 9 2)"
             }
         ],
         "LocationID": 361,
@@ -2284,7 +2284,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 129,
@@ -2299,7 +2299,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 130,
@@ -2314,7 +2314,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 131,
@@ -2329,7 +2329,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 132,
@@ -2344,7 +2344,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 133,
@@ -2419,7 +2419,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1950 && Defense 3 && DungeonState 6 2"
+                "Method": "Level 40 && Power 1950 && Defense 4 && DungeonState 6 2"
             }
         ],
         "LocationID": 346,
@@ -2434,7 +2434,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1950 && Defense 3 && DungeonState 6 2"
+                "Method": "Level 40 && Power 1950 && Defense 4 && DungeonState 6 2"
             }
         ],
         "LocationID": 347,
@@ -2449,7 +2449,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1950 && Defense 3 && DungeonState 6 2"
+                "Method": "Level 40 && Power 1950 && Defense 4 && DungeonState 6 2"
             }
         ],
         "LocationID": 348,
@@ -2464,7 +2464,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 950 && Defense 2 && DungeonState 6 1"
+                "Method": "Level 20 && Power 950 && Defense 3 && DungeonState 6 1"
             }
         ],
         "LocationID": 134,
@@ -2479,7 +2479,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 950 && Defense 2 && DungeonState 6 1"
+                "Method": "Level 20 && Power 950 && Defense 3 && DungeonState 6 1"
             }
         ],
         "LocationID": 135,
@@ -2614,7 +2614,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 417,
@@ -2629,7 +2629,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 418,
@@ -2644,7 +2644,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 419,
@@ -2659,7 +2659,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 420,
@@ -2674,7 +2674,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 950 && Defense 2"
+                "Method": "Level 30 && Power 950 && Defense 3"
             }
         ],
         "LocationID": 421,
@@ -2737,7 +2737,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 30 2"
+                "Method": "Level 50 && Power 2350 && Defense 4 && DungeonState 30 2"
             }
         ],
         "LocationID": 276,
@@ -2752,7 +2752,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 30 2"
+                "Method": "Level 50 && Power 2350 && Defense 4 && DungeonState 30 2"
             }
         ],
         "LocationID": 277,
@@ -2767,7 +2767,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 30 2"
+                "Method": "Level 50 && Power 2350 && Defense 4 && DungeonState 30 2"
             }
         ],
         "LocationID": 279,
@@ -2782,7 +2782,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 30 2"
+                "Method": "Level 50 && Power 2350 && Defense 4 && DungeonState 30 2"
             }
         ],
         "LocationID": 280,
@@ -2797,7 +2797,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2350 && Defense 3 && DungeonState 30 2"
+                "Method": "Level 50 && Power 2350 && Defense 4 && DungeonState 30 2"
             }
         ],
         "LocationID": 278,
@@ -2812,7 +2812,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2750 && Defense 3 && DungeonState 30 2"
+                "Method": "Level 50 && Power 2750 && Defense 4 && DungeonState 30 2"
             }
         ],
         "LocationID": 281,
@@ -2827,7 +2827,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2750 && Defense 3 && DungeonState 30 2"
+                "Method": "Level 50 && Power 2750 && Defense 4 && DungeonState 30 2"
             }
         ],
         "LocationID": 282,
@@ -2887,7 +2887,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 117,
@@ -2902,7 +2902,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 119,
@@ -2918,7 +2918,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 120,
@@ -2934,7 +2934,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 121,
@@ -2949,7 +2949,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Level 10 && Power 650 && Defense 1"
             }
         ],
         "LocationID": 122,
@@ -2994,7 +2994,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 136,
@@ -3009,7 +3009,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 137,
@@ -3024,7 +3024,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 138,
@@ -3039,7 +3039,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 139,
@@ -3054,7 +3054,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 400 && Defense 1"
+                "Method": "Level 20 && Power 650 && Defense 2"
             }
         ],
         "LocationID": 140,
@@ -3069,7 +3069,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1750 && Defense 2 && DungeonState 7 2"
+                "Method": "Level 40 && Power 1750 && Defense 3 && DungeonState 7 2"
             }
         ],
         "LocationID": 349,
@@ -3084,7 +3084,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1750 && Defense 2 && DungeonState 7 2"
+                "Method": "Level 40 && Power 1750 && Defense 3 && DungeonState 7 2"
             }
         ],
         "LocationID": 350,
@@ -3099,7 +3099,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1750 && Defense 2 && DungeonState 7 2"
+                "Method": "Level 40 && Power 1750 && Defense 3 && DungeonState 7 2"
             }
         ],
         "LocationID": 351,
@@ -3114,7 +3114,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1750 && Defense 2 && DungeonState 7 2"
+                "Method": "Level 40 && Power 1750 && Defense 3 && DungeonState 7 2"
             }
         ],
         "LocationID": 352,
@@ -3129,7 +3129,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 60 && Power 3650 && Defense 4 && DungeonState 7 2"
+                "Method": "Level 60 && Power 3650 && Defense 5 && DungeonState 7 2"
             }
         ],
         "LocationID": 353,
@@ -3144,7 +3144,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 60 && Power 3650 && Defense 4 && DungeonState 7 2"
+                "Method": "Level 60 && Power 3650 && Defense 5 && DungeonState 7 2"
             }
         ],
         "LocationID": 354,
@@ -3159,7 +3159,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 70 && Power 3950 && Defense 4 && DungeonState 7 2"
+                "Method": "Level 70 && Power 3950 && Defense 5 && DungeonState 7 2"
             }
         ],
         "LocationID": 355,
@@ -3174,7 +3174,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 1650 && Defense 2 && DungeonState 7 1"
+                "Method": "Level 30 && Power 1650 && Defense 3 && DungeonState 7 1"
             }
         ],
         "LocationID": 141,
@@ -3189,7 +3189,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 1650 && Defense 2 && DungeonState 7 1"
+                "Method": "Level 30 && Power 1650 && Defense 3 && DungeonState 7 1"
             }
         ],
         "LocationID": 142,
@@ -3204,7 +3204,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 750 && Defense 2"
+                "Method": "Level 30 && Power 750 && Defense 3"
             }
         ],
         "LocationID": 191,
@@ -3266,7 +3266,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1950 && Defense 3"
+                "Method": "Level 40 && Power 1950 && Defense 4"
             }
         ],
         "LocationID": 188,
@@ -3371,7 +3371,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 10 && Power 350 && Defense 1"
+                "Method": "Level 10 && Power 350 && Defense 2"
             }
         ],
         "LocationID": 163,
@@ -3566,7 +3566,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 500 && Defense 2"
+                "Method": "Level 20 && Power 750 && Defense 2"
             }
         ],
         "LocationID": 179,
@@ -3581,7 +3581,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 500 && Defense 2"
+                "Method": "Level 20 && Power 750 && Defense 2"
             }
         ],
         "LocationID": 180,
@@ -3596,7 +3596,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 500 && Defense 2"
+                "Method": "Level 20 && Power 750 && Defense 2"
             }
         ],
         "LocationID": 181,
@@ -3611,7 +3611,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 500 && Defense 2"
+                "Method": "Level 20 && Power 750 && Defense 2"
             }
         ],
         "LocationID": 182,
@@ -3626,7 +3626,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 500 && Defense 2"
+                "Method": "Level 20 && Power 750 && Defense 2"
             }
         ],
         "LocationID": 172,
@@ -3641,7 +3641,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 500 && Defense 2"
+                "Method": "Level 20 && Power 750 && Defense 2"
             }
         ],
         "LocationID": 173,
@@ -3656,7 +3656,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 500 && Defense 2"
+                "Method": "Level 20 && Power 750 && Defense 2"
             }
         ],
         "LocationID": 174,
@@ -3671,7 +3671,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 500 && Defense 2"
+                "Method": "Level 20 && Power 750 && Defense 2"
             }
         ],
         "LocationID": 175,
@@ -3686,7 +3686,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 1650 && Defense 2"
+                "Method": "Level 30 && Power 1650 && Defense 3"
             }
         ],
         "LocationID": 176,
@@ -3702,7 +3702,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1950 && Defense 3 && (DungeonState 13 1 || DungeonState 14 1)"
+                "Method": "Level 40 && Power 1950 && Defense 4 && (DungeonState 13 1 || DungeonState 14 1)"
             }
         ],
         "LocationID": 177,
@@ -3718,7 +3718,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1950 && Defense 3 && (DungeonState 13 1 || DungeonState 14 1)"
+                "Method": "Level 40 && Power 1950 && Defense 4 && (DungeonState 13 1 || DungeonState 14 1)"
             }
         ],
         "LocationID": 178,
@@ -3734,7 +3734,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2750 && Defense 3 && (DungeonState 13 2 || DungeonState 14 2)"
+                "Method": "Level 50 && Power 2750 && Defense 4 && (DungeonState 13 2 || DungeonState 14 2)"
             }
         ],
         "LocationID": 391,
@@ -3749,7 +3749,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+                "Method": "Level 40 && Power 2150 && Defense 4 && DungeonState 13 2"
             }
         ],
         "LocationID": 385,
@@ -3764,7 +3764,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+                "Method": "Level 40 && Power 2150 && Defense 4 && DungeonState 13 2"
             }
         ],
         "LocationID": 386,
@@ -3779,7 +3779,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+                "Method": "Level 40 && Power 2150 && Defense 4 && DungeonState 13 2"
             }
         ],
         "LocationID": 387,
@@ -3794,7 +3794,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+                "Method": "Level 40 && Power 2150 && Defense 4 && DungeonState 13 2"
             }
         ],
         "LocationID": 388,
@@ -3809,7 +3809,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+                "Method": "Level 40 && Power 2150 && Defense 4 && DungeonState 13 2"
             }
         ],
         "LocationID": 423,
@@ -3824,7 +3824,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+                "Method": "Level 40 && Power 2150 && Defense 4 && DungeonState 13 2"
             }
         ],
         "LocationID": 389,
@@ -3839,7 +3839,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+                "Method": "Level 40 && Power 2150 && Defense 4 && DungeonState 13 2"
             }
         ],
         "LocationID": 425,
@@ -3854,7 +3854,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 2150 && Defense 3 && DungeonState 13 2"
+                "Method": "Level 40 && Power 2150 && Defense 4 && DungeonState 13 2"
             }
         ],
         "LocationID": 426,
@@ -3869,7 +3869,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 2350 && Defense 3 && (DungeonState 13 2 || DungeonState 14 2)"
+                "Method": "Level 50 && Power 2350 && Defense 4 && (DungeonState 13 2 || DungeonState 14 2)"
             }
         ],
         "LocationID": 390,
@@ -3884,7 +3884,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 60 && Power 3150 && Defense 3 && (DungeonState 13 2 || DungeonState 14 2)"
+                "Method": "Level 60 && Power 3150 && Defense 4 && (DungeonState 13 2 || DungeonState 14 2)"
             }
         ],
         "LocationID": 392,
@@ -3899,7 +3899,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 111,
@@ -3914,7 +3914,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 112,
@@ -3929,7 +3929,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 114,
@@ -3944,7 +3944,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 115,
@@ -3959,7 +3959,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 113,
@@ -3974,7 +3974,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 101,
@@ -3989,7 +3989,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 103,
@@ -4004,7 +4004,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 106,
@@ -4019,7 +4019,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 104,
@@ -4034,7 +4034,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 102,
@@ -4049,7 +4049,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Power 50 && Defense 1"
+                "Method": "Power 50 && Defense 0"
             }
         ],
         "LocationID": 105,
@@ -4064,7 +4064,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 10 && Power 350 && Defense 1"
+                "Method": "Level 10 && Power 350 && Defense 2"
             }
         ],
         "LocationID": 153,
@@ -4079,7 +4079,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 10 && Power 350 && Defense 1"
+                "Method": "Level 10 && Power 350 && Defense 2"
             }
         ],
         "LocationID": 154,
@@ -4094,7 +4094,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 10 && Power 350 && Defense 1"
+                "Method": "Power 350 && Defense 2"
             }
         ],
         "LocationID": 155,
@@ -4110,7 +4110,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 1500 && Defense 2"
+                "Method": "Level 30 && Power 1500 && Defense 3"
             }
         ],
         "LocationID": 156,
@@ -4219,7 +4219,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 2150 && Defense 3 && (DungeonState 10 1 || DungeonState 11 1)"
+                "Method": "Level 30 && Power 2150 && Defense 4 && (DungeonState 10 1 || DungeonState 11 1)"
             }
         ],
         "LocationID": 157,
@@ -4235,7 +4235,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 2150 && Defense 3 && (DungeonState 10 1 || DungeonState 11 1)"
+                "Method": "Level 30 && Power 2150 && Defense 4 && (DungeonState 10 1 || DungeonState 11 1)"
             }
         ],
         "LocationID": 158,
@@ -4250,7 +4250,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 10 && Power 350 && Defense 1"
+                "Method": "Level 10 && Power 350 && Defense 2"
             }
         ],
         "LocationID": 159,
@@ -4265,7 +4265,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 10 && Power 350 && Defense 1"
+                "Method": "Level 10 && Power 350 && Defense 2"
             }
         ],
         "LocationID": 160,
@@ -4280,7 +4280,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 10 && Power 350 && Defense 1"
+                "Method": "Level 10 && Power 350 && Defense 2"
             }
         ],
         "LocationID": 161,
@@ -4295,7 +4295,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 10 && Power 350 && Defense 1"
+                "Method": "Level 10 && Power 350 && Defense 2"
             }
         ],
         "LocationID": 162,
@@ -4430,7 +4430,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1250 && Defense 2 && DungeonState 2 2"
+                "Method": "Level 40 && Power 1250 && Defense 3 && DungeonState 2 2"
             }
         ],
         "LocationID": 335,
@@ -4445,7 +4445,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 10 && Power 450 && Defense 1 && DungeonState 2 2"
+                "Method": "Level 10 && Power 450 && Defense 2 && DungeonState 2 2"
             }
         ],
         "LocationID": 330,
@@ -4460,7 +4460,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 10 && Power 450 && Defense 1 && DungeonState 2 2"
+                "Method": "Level 10 && Power 450 && Defense 2 && DungeonState 2 2"
             }
         ],
         "LocationID": 331,
@@ -4475,7 +4475,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 450 && Defense 1 && DungeonState 2 2"
+                "Method": "Level 20 && Power 450 && Defense 2 && DungeonState 2 2"
             }
         ],
         "LocationID": 332,
@@ -4490,7 +4490,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 550 && Defense 1 && DungeonState 3 2"
+                "Method": "Level 20 && Power 550 && Defense 2 && DungeonState 3 2"
             }
         ],
         "LocationID": 336,
@@ -4505,7 +4505,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 600 && Defense 1 && DungeonState 3 2"
+                "Method": "Level 30 && Power 600 && Defense 2 && DungeonState 3 2"
             }
         ],
         "LocationID": 337,
@@ -4520,7 +4520,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 500 && Defense 1 && DungeonState 3 2"
+                "Method": "Level 30 && Power 500 && Defense 2 && DungeonState 3 2"
             }
         ],
         "LocationID": 338,
@@ -4535,7 +4535,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 30 && Power 550 && Defense 1 && DungeonState 3 2"
+                "Method": "Level 30 && Power 550 && Defense 2 && DungeonState 3 2"
             }
         ],
         "LocationID": 339,
@@ -4550,7 +4550,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 20 && Power 400 && Defense 1 && DungeonState 3 2"
+                "Method": "Level 20 && Power 400 && Defense 2 && DungeonState 3 2"
             }
         ],
         "LocationID": 340,
@@ -4565,7 +4565,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1250 && Defense 2 && DungeonState 3 2"
+                "Method": "Level 40 && Power 1250 && Defense 3 && DungeonState 3 2"
             }
         ],
         "LocationID": 341,
@@ -4581,7 +4581,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1250 && Defense 2 && (DungeonState 15 1 || DungeonState 16 1)"
+                "Method": "Level 40 && Power 1250 && Defense 3 && (DungeonState 15 1 || DungeonState 16 1)"
             }
         ],
         "LocationID": 189,
@@ -4597,7 +4597,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 1250 && Defense 2 && (DungeonState 15 1 || DungeonState 16 1)"
+                "Method": "Level 50 && Power 1250 && Defense 3 && (DungeonState 15 1 || DungeonState 16 1)"
             }
         ],
         "LocationID": 190,
@@ -4673,7 +4673,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 40 && Power 1450 && Defense 2 && (DungeonState 15 2 || DungeonState 16 2)"
+                "Method": "Level 40 && Power 1450 && Defense 3 && (DungeonState 15 2 || DungeonState 16 2)"
             }
         ],
         "LocationID": 397,
@@ -4748,7 +4748,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 50 && Power 1650 && Defense 3 && DungeonState 15 2"
+                "Method": "Level 50 && Power 1650 && Defense 4 && DungeonState 15 2"
             }
         ],
         "LocationID": 398,
