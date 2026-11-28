@@ -3446,7 +3446,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 90 && Power 5450 && Defense 6"
+                "Method": "Level 90 && Power 5450 && Defense 5"
             }
         ],
         "LocationID": 314,
@@ -3461,7 +3461,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 90 && Power 5450 && Defense 6"
+                "Method": "Level 90 && Power 5450 && Defense 5"
             }
         ],
         "LocationID": 315,
@@ -3476,7 +3476,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 90 && Power 5450 && Defense 6"
+                "Method": "Level 90 && Power 5450 && Defense 5"
             }
         ],
         "LocationID": 316,
@@ -3491,7 +3491,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 90 && Power 5450 && Defense 6"
+                "Method": "Level 90 && Power 5450 && Defense 5"
             }
         ],
         "LocationID": 317,
@@ -3506,7 +3506,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 90 && Power 5450 && Defense 6"
+                "Method": "Level 90 && Power 5450 && Defense 5"
             }
         ],
         "LocationID": 318,
@@ -3521,7 +3521,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Level 90 && Power 6550 && Defense 6"
+                "Method": "Level 90 && Power 6550 && Defense 5"
             }
         ],
         "LocationID": 319,
