@@ -8,12 +8,15 @@ from .globals import RuleToApNames
 from .options import NepRb2Options
 from worlds.AutoWorld import LogicMixin
 from typing import Dict,Set
-from .globals import RuleToApNames,ApNamesToRule,DungeonIdDict
+from .globals import RuleToApNames,ApNamesToRule,DungeonIdDict,EnemyDict
 
 class NepRB2Logic():
 
-    def can_reach_enemy(enemy:str,state:CollectionState,player:int):
-        return state.can_reach_location(enemy,player)
+    def can_reach_enemy(enemy:int,state:CollectionState,player:int):
+        if enemy in EnemyDict:
+            state.can_reach_location(EnemyDict[enemy]["LocationName"],player)
+        raise ValueError(f"Enemy {enemy} not known.")            
+
 
     def can_reach_dungeon(dungeon:str,changeFlag:int,state:CollectionState,player:int):
         return state.can_reach_region(dungeon,player)

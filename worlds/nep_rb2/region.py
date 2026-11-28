@@ -29,8 +29,8 @@ def loadResources():
             case "Treasure":
                 loc["LocationID"] += TreasureBaseID
             case "Enemy":
+                EnemyDict[loc["LocationID"]] = loc
                 loc["LocationID"] += EnemyBaseID
-                EnemyDict[loc["LocationName"]] = loc
             case "Quest":
                 loc["LocationID"] += QuestBaseID
         a = 2

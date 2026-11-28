@@ -96,7 +96,7 @@ class NepRb2World(World):
         return {
             "options":self.options.get_options(),
             "gear_progression":progressiveGear,
-            "starting_character":self.starting_character
+            "start_character":ApNamesToRule["Character"][self.starting_character]["ID"]
         }
     @staticmethod
     def interpret_slot_data(slot_data: dict[str, Any]) -> dict[str, Any]:
