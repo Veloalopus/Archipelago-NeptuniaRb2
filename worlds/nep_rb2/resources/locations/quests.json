@@ -22,7 +22,7 @@
         ],
         "Requirement": [
             {
-                "Method": "False"
+                "Method": "Craft NEP_BULL"
             }
         ],
         "LocationID": 2,
@@ -1597,7 +1597,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Material WORLD_TREE_LEAF && WATERMELON_SKIN"
+                "Method": "Material WORLD_TREE_LEAF && Material WATERMELON_SKIN"
             }
         ],
         "LocationID": 107,
@@ -1642,7 +1642,7 @@
         ],
         "Requirement": [
             {
-                "Method": "Material MAGIC_STONE && ORICHALCUM && GOLD_ORE"
+                "Method": "Material MAGIC_STONE && Material ORICHALCUM && Material GOLD_ORE"
             }
         ],
         "LocationID": 110,

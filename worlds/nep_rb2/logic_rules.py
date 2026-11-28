@@ -14,7 +14,7 @@ class NepRB2Logic():
 
     def can_reach_enemy(enemy:int,state:CollectionState,player:int):
         if enemy in EnemyDict:
-            state.can_reach_location(EnemyDict[enemy]["LocationName"],player)
+            return state.can_reach_location(EnemyDict[enemy]["LocationName"],player)
         raise ValueError(f"Enemy {enemy} not known.")            
 
 
@@ -55,6 +55,9 @@ class NepRB2Logic():
     
     def has_material(item:str,state:CollectionState,player:int):
         return state.has(f"FARM_{item}",player)
+        
+    def can_craft(item:str,state:CollectionState,player:int):
+        return state.has(f"CRAFT_{item}",player)
     
     def has_dungeon_state(dungeonId:int,change:int,state:CollectionState,player:int):
         replace = {9:8,
