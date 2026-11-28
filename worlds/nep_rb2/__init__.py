@@ -12,10 +12,10 @@ from worlds.LauncherComponents import Component, Type, components, launch_subpro
 from Options import Option
 
 from .region import *
-from .items import NepRb2Item, item_table
+from .items import NepRb2Item, item_table,progressiveGear
 from .region import loadLocations,Nep2RegionDeft
 from .options import NepRb2Options
-from .names import ItemNames,progressiveGear
+from .names import ItemNames
 from .globals import ApNamesToRule
 
 
@@ -64,13 +64,13 @@ class NepRb2World(World):
         for name, data in item_table.items():
             self.item_quantities[name] = data.default_quantity
 
-
         if self.options.random_character.value > 0:
-            starting_character = self.random.choice(list(ApNamesToRule["Character"].keys()))
+            self.starting_character = self.random.choice(list(ApNamesToRule["Character"].keys()))
         else:
-            starting_character = "Character - Nepgear"
-        self.item_quantities[starting_character] = -1
-        self.multiworld.push_precollected(self.create_item(starting_character))
+            self.starting_character = "Character - Nepgear"
+        self.item_quantities[self.starting_character] = -1
+        self.multiworld.push_precollected(self.create_item(self.starting_character))
+        self.multiworld.push_precollected(self.create_item("Dungeon - Virtua Forest"))
 
         numbersOfItemsInTheGame = len(self.multiworld.get_unfilled_locations(self.player))
 
@@ -95,6 +95,8 @@ class NepRb2World(World):
     def fill_slot_data(self) -> dict:
         return {
             "options":self.options.get_options(),
+            "gear_progression":progressiveGear,
+            "starting_character":self.starting_character
         }
     @staticmethod
     def interpret_slot_data(slot_data: dict[str, Any]) -> dict[str, Any]:

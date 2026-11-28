@@ -33,6 +33,7 @@ class NepRb2ItemData():
 item_table: Dict[str,NepRb2ItemData] ={
 }
 
+progressiveGear = {}    
 
 
 def loadItems():
@@ -48,6 +49,8 @@ def loadItems():
 
 
     for item in items:
+        if item["Group"] == "ProgressiveGear":
+            progressiveGear[item["ID"]] = item["Gear"]
         match item["Group"]:
             case "Dungeon":
                 item["ID"] += apDungeonItemBaseID
@@ -71,11 +74,11 @@ def loadItems():
         if not item["Group"] in RuleToApNames:
             RuleToApNames[item["Group"]] = {}
             ApNamesToRule[item["Group"]] = {}
-           
+
+
         RuleToApNames[item["Group"]][item["Name"]] = item
         ApNamesToRule[item["Group"]][item["DisplayName"]] = item
         item_table[item["DisplayName"]] = itemData
-
-
     
+
 loadItems()

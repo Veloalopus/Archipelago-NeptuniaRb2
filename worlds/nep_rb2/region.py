@@ -26,14 +26,14 @@ def loadResources():
         locations += json.loads(file.read_text())
     for loc in locations:
         match loc["Type"]:
-            case "LocationID":
-                loc["ID"] += TreasureBaseID
+            case "Treasure":
+                loc["LocationID"] += TreasureBaseID
             case "Enemy":
                 loc["LocationID"] += EnemyBaseID
                 EnemyDict[loc["LocationName"]] = loc
             case "Quest":
                 loc["LocationID"] += QuestBaseID
-
+        a = 2
     resourcesFiles = files(__name__) / "resources"
     regions = json.loads(resourcesFiles.joinpath("region.json").read_text())
     for region in regions:
@@ -91,8 +91,7 @@ class Nep2RegionDeft:
             id = location["LocationID"]
             if id == 0:
                 id = None
-            else:
-                id = AddIdOffest(id,location["Type"])
+
                 
             location_name = location["LocationName"]
             if len(location["Region"]) == 1 and location["Type"] != "Enemy":
