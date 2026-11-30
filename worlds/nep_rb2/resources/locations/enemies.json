@@ -3590,21 +3590,6 @@
     },
     {
         "Item": "",
-        "LocationName": "Enemy - Viral Apeldoom",
-        "Region": [
-            "Underverse Depths"
-        ],
-        "Requirement": [
-            {
-                "Method": "Level 20 && Power 750 && Defense 2"
-            }
-        ],
-        "LocationID": 181,
-        "Type": "Enemy",
-        "DLC": 0
-    },
-    {
-        "Item": "",
         "LocationName": "Enemy - Pal Shell",
         "Region": [
             "Underverse Depths"
