@@ -8,7 +8,7 @@
         ],
         "Requirement": [
             {
-                "Method":"Tracker LASTSTATION_FIGHT && Tracker LEANBOX_FIGHT && Tracker LOWEE_FIGHT"
+                "Method":"Tracker LASTSTATION_FIGHT && Tracker LEANBOX_FIGHT && Tracker LOWEE_FIGHT && Item Key OLD_SWORD"
             }
         ],
         "LocationID": 0,
