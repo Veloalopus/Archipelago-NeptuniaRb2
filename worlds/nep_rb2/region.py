@@ -94,7 +94,14 @@ class Nep2RegionDeft:
                 continue
             if len(location["Region"]) == 0:
                 continue
-            
+
+            rule = ""
+            for partial_rule in location["Requirement"]:
+                rule += f"({partial_rule["Method"]})"
+
+            ap_rule = parse_expression_logic(rule)
+            ap_rule = evaluate_rule(ap_rule,self.player,self.options)
+
             id = location["LocationID"]
             if id == 0:
                 id = None
@@ -108,14 +115,9 @@ class Nep2RegionDeft:
                 self.multiworld.regions.append(Region(region_name, self.player, self.multiworld))
                 for multiRegion in location["Region"]:
                     if multiRegion in regions:
-                        regions[multiRegion].add_exits([region_name])
+                        regions[multiRegion].add_exits([region_name],{region_name:ap_rule})
 
-            rule = ""
-            for partial_rule in location["Requirement"]:
-                rule += f"({partial_rule["Method"]})"
 
-            ap_rule = parse_expression_logic(rule)
-            ap_rule = evaluate_rule(ap_rule,self.player,self.options)
 
                 
 
@@ -133,6 +135,17 @@ class Nep2RegionDeft:
                 if "Change" in location["LocationName"]:
                     ap_location.show_in_spoiler = False
  
+            if location["Type"] == "Enemy":
+                ap_location2 = Rb2Location(
+                    self.player,
+                    "KILLED_"+location_name,
+                    None,
+                    regions[region_name]
+                )
+                ap_location2.place_locked_item(NepRb2Item(ap_location2.name,ItemClassification.progression,None,self.player))
+                set_rule(ap_location2,ap_rule)
+                regions[region_name].locations.append(ap_location2)
+
 
             regions[region_name].locations.append(ap_location)
 

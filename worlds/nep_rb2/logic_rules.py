@@ -14,7 +14,7 @@ class NepRB2Logic():
 
     def can_reach_enemy(enemy:int,state:CollectionState,player:int):
         if enemy in EnemyDict:
-            return state.can_reach_location(EnemyDict[enemy]["LocationName"],player)
+            return state.has("KILLED_"+EnemyDict[enemy]["LocationName"],player)
         raise ValueError(f"Enemy {enemy} not known.")            
 
 

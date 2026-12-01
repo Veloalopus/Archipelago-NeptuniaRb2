@@ -1,21 +1,6 @@
 [
     {
         "Item": "",
-        "LocationName": "[Hunt] Defeating Dogoos",
-        "Region": [
-            "Quest"
-        ],
-        "Requirement": [
-            {
-                "Method": "Enemy 101"
-            }
-        ],
-        "LocationID": 1,
-        "Type": "Quest",
-        "DLC": 0
-    },
-    {
-        "Item": "",
         "LocationName": "Seeking Nep Bull",
         "Region": [
             "Quest"
