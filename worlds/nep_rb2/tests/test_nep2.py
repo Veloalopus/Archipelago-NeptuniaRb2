@@ -32,3 +32,10 @@ class TestApWorld(Nep2RBTestBase):
     def test_Goal(self) -> None:
         self.collect_all_but([])
         self.assertTrue(self.can_reach_location("Gamindustri Graveyard - Deity Of Sin Arfoire"))
+
+    def test_Farm_Material(self) -> None:
+        items = ["Progressive Armor","Noire - Progressive Weapons","Character - Histoire","LEVEL_20","Dungeon - Midcompany","ADD_ENEMIES_MIDCOMPANY","CHANGE_ITEMS_MIDCOMPANY","CHANGE_DUNGEON_MIDCOMPANY"]
+        self.collect_by_name(items)
+        self.assertTrue(self.can_reach_region("Midcompany"))
+        self.assertFalse(self.can_reach_region("Enemy - Killmochine"))
+        self.assertFalse(self.can_reach_location("Farm PACHIMON_CIRCUIT"))

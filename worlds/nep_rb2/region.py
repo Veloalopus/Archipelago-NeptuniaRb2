@@ -134,17 +134,7 @@ class Nep2RegionDeft:
                     ap_location.show_in_spoiler = False
                 if "Change" in location["LocationName"]:
                     ap_location.show_in_spoiler = False
- 
-            if location["Type"] == "Enemy":
-                ap_location2 = Rb2Location(
-                    self.player,
-                    "KILLED_"+location_name,
-                    None,
-                    regions[region_name]
-                )
-                ap_location2.place_locked_item(NepRb2Item(ap_location2.name,ItemClassification.progression,None,self.player))
-                set_rule(ap_location2,ap_rule)
-                regions[region_name].locations.append(ap_location2)
+
 
 
             regions[region_name].locations.append(ap_location)
